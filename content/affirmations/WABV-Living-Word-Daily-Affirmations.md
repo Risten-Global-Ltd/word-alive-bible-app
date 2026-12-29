@@ -1803,3 +1803,197 @@ He who sits on the throne says, I am making everything new! I look forward to a 
 The Son of Man came to seek and to save the lost, and I share His heart! The Lord takes no pleasure in the death of the wicked, but rather that they turn from their ways and live. He is patient with us, not wanting anyone to perish, but everyone to come to repentance. I carry great sorrow and unceasing anguish for those who do not yet know Him. I pray by name for the ones I love who are far from God. I decline the stiff judgement that forgets how He found me. I love without condition and I speak without pressure. I listen, I serve and I stay near. The Shepherd leaves ninety-nine to search for the one, and I want to go with Him. Heaven rejoices over each homecoming. Today I will pray, I will love and I will be ready to speak. Thank You, Lord, for finding me! Hallelujah!
 
 **Scriptural foundation:** Luke 19:10; Romans 9:2–3; Ezekiel 33:11; 2 Peter 3:9.
+
+### Monday 9 August 2027
+
+*WABV-LW-224 · Day 224 of 368 · 150 words*
+
+What I sow, I will reap, and I choose to sow to the Spirit! I plant seeds of righteousness and I will harvest the fruit of unfailing love. The Lord crowns the year with His bounty, and the paths where He walks overflow with richness. Like a farmer waiting for the precious crop, I am patient until the early and late rains fall. Quiet faithfulness, private prayer and daily kindness are buried now, but they are growing. I give thanks for what has already ripened: friendships, lessons, answered prayers and provisions. I look at the fields and I see His generosity. Where there has been drought, I trust the coming rain. Where there has been weed, I pull and begin again. My life is not random; it is cultivated. Today I plant something good, knowing that He is the Lord of every harvest. Thank You, Father, for Your abundance! Hallelujah!
+
+**Scriptural foundation:** Galatians 6:7–8; Hosea 10:12; Psalm 65:11; James 5:7.
+
+### Tuesday 10 August 2027
+
+*WABV-LW-225 · Day 225 of 368 · 154 words*
+
+The Lord has uncovered my eyes and swung me round from the dark toward the light, out of Satan's grip and into God's hand, so that I could be pardoned and counted among His set-apart people! The people walking in darkness have seen a great light; on those living in the land of deep shadow a light has dawned. I was asleep, and He called, Wake up, and Christ shines on me. My old life no longer owns me. I step into the day with clear eyes and a grateful heart. I tell others how He found me, because my story may be a lamp for someone still stumbling. I am redeemed, I am forgiven and I have a place at the table. The light that found me will keep leading me. Every sunrise reminds me that darkness was never the end. Today I walk in brightness. Thank You, Lord, for rescuing me! Hallelujah!
+
+**Scriptural foundation:** Acts 26:18; Colossians 1:13–14; Isaiah 9:2; Ephesians 5:14.
+
+### Wednesday 11 August 2027
+
+*WABV-LW-226 · Day 226 of 368 · 155 words*
+
+I approach the throne of grace with confidence, so that I may receive mercy and find grace to help me in my time of need! I come with humility, as the tax collector did, saying simply, God, have mercy on me, and I go home justified. You hear the desire of the afflicted, Lord; You encourage them, and You listen to their cry. The high and lofty One who lives for ever, whose name is holy, dwells with the contrite and lowly in spirit. I am welcome because of Jesus, not because of my record. In prayer I am both small and loved, dependent and invited. I bring my questions, my failures and my longings without polish. He receives me, revives me and sends me back with strength. The door is never locked, and the line is never busy. Today I draw near, and I am helped. Thank You, Lord, for the open throne! Hallelujah!
+
+**Scriptural foundation:** Hebrews 4:16; Luke 18:13–14; Psalm 10:17; Isaiah 57:15.
+
+### Thursday 12 August 2027
+
+*WABV-LW-227 · Day 227 of 368 · 154 words*
+
+The Word that goes out from His mouth will not return to Him empty, but will accomplish what He desires and achieve the purpose for which He sent it! It is alive and active, sharper than any double-edged sword, piercing even to dividing soul and spirit, and it judges the thoughts and attitudes of the heart. Is not My word like fire, declares the Lord, and like a hammer that breaks a rock in pieces? The Word of the Lord is right and true, and He is faithful in all He does. I speak it, I read it and I trust it. Where it cuts, it heals; where it breaks, it builds. I plant it in my children, my friends and my own mind, and I expect it to work. It is never idle. It does what He sends it to do. Today I trust the Word to accomplish His purposes through me. Hallelujah!
+
+**Scriptural foundation:** Isaiah 55:11; Hebrews 4:12; Jeremiah 23:29; Psalm 33:4.
+
+### Friday 13 August 2027
+
+*WABV-LW-228 · Day 228 of 368 · 149 words*
+
+You did not choose Me, Jesus says, but I chose you and appointed you so that you might go and bear fruit, fruit that will last! I want to live a life worthy of the Lord and please Him in every way: bearing fruit in every good work, growing in the knowledge of God. I am filled with the fruit of righteousness that comes through Jesus Christ, to the glory and praise of God. I do not manufacture fruit in my own strength; I grow it by staying near Him. I decline the pressure of comparison. Lasting fruit means people helped, truth told, peace made and love shown. I yield, and the Gardener tends. I produce in season, and the leaf stays green. Whatever I do prospers in the way that matters most to heaven. Today I will bear fruit that lasts. Thank You, Lord, for choosing me! Hallelujah!
+
+**Scriptural foundation:** John 15:16; Colossians 1:10; Philippians 1:11; Psalm 1:3.
+
+### Saturday 14 August 2027
+
+*WABV-LW-229 · Day 229 of 368 · 151 words*
+
+Because of the tender mercy of our God, the rising sun will come to us from heaven! Remember, Lord, Your great mercy and love, for they are from of old. Can a mother forget the baby at her breast? Though she may forget, I will not forget you; see, I have engraved you on the palms of My hands. Though He brings grief, He will show compassion, so great is His unfailing love. His mercy is not a mood; it is His nature. It is gentle with my weakness, patient with my slowness and generous with my failure. When I hear the whisper of condemnation, I look at the engraving on His palms. I am never forgotten, never discarded and never beyond His reach. His compassion is wide enough for my family, my community and my world. Today I rest in the softness of His love. Thank You, merciful Father! Hallelujah!
+
+**Scriptural foundation:** Luke 1:78; Psalm 25:6; Isaiah 49:15–16; Lamentations 3:32.
+
+### Sunday 15 August 2027
+
+*WABV-LW-230 · Day 230 of 368 · 150 words*
+
+I pray for kings and all those in authority, that we may live peaceful and quiet lives in all godliness and holiness! I work for the welfare of the town where I live and pray for it before the Lord, since its flourishing is bound up with mine. Righteousness exalts a nation, but sin condemns any people. Blessed is the nation whose God is the Lord. I pray for the leaders I like and for the ones I do not, for those in government, in courts, in schools and in hospitals. I ask the Lord for justice, mercy, honesty and healing across the land. I believe that prayer shapes history. The Lord hears, and He moves. I am a citizen of heaven who loves the place where I am sent. Today I will intercede for my country, and I will act where I can. Thank You, King of kings! Hallelujah!
+
+**Scriptural foundation:** 1 Timothy 2:1–2; Jeremiah 29:7; Proverbs 14:34; Psalm 33:12.
+
+### Monday 16 August 2027
+
+*WABV-LW-231 · Day 231 of 368 · 153 words*
+
+In repentance and rest is my salvation, in quietness and trust is my strength! I have stilled and quieted my soul, like a weaned child with its mother, like a weaned child is my soul within me. I wait patiently for the Lord, and I do not fret when others succeed in their ways. The Lord will fight for me; I need only be still. In a world that thinks noise is power, I choose quiet trust. I breathe slowly. I pray briefly. I wait expectantly. Often the best response to a crisis is to do the next sensible thing and to trust the Lord with the rest. My calm is contagious. Others find it easier to think and to hope when I am near. It comes from a well that does not run dry. Today I will rest in Him, and I will see His rescue. Thank You, Lord, my Defender! Hallelujah!
+
+**Scriptural foundation:** Isaiah 30:15; Psalm 131:2; Psalm 37:7; Exodus 14:14.
+
+### Tuesday 17 August 2027
+
+*WABV-LW-232 · Day 232 of 368 · 149 words*
+
+I do not forget to show hospitality to strangers, for by so doing some have shown hospitality to angels without knowing it! I share with the Lord's people who are in need, and I practise hospitality. I offer it to one another without grumbling. When I give a banquet, I invite the poor, the crippled, the lame and the blind, and I am blessed, because they cannot repay me. My home is a harbour. The table is set, the kettle is on and the door is open. Warmth matters more than perfection. I listen to my guests, I learn their names and I honour their stories. Around my table, barriers fall. People who arrive as strangers leave as friends, and some as family. The Lord Jesus is the unseen guest at every meal. Today I will invite someone in. Thank You, Father, for opening Your home to me! Hallelujah!
+
+**Scriptural foundation:** Hebrews 13:2; Romans 12:13; 1 Peter 4:9; Luke 14:13–14.
+
+### Wednesday 18 August 2027
+
+*WABV-LW-233 · Day 233 of 368 · 158 words*
+
+I have hidden Your Word in my heart, so that I might not sin against You! My comfort in affliction is this: Your promise preserves my life. I rejoice in Your promise like one who finds great spoil. You are my refuge and my shield; I have put my hope in Your Word. I memorise it, I recite it and I let it dwell in me richly. On the road, in the queue and in the dark, verses rise in my mind like old friends. They counsel me, correct me and cheer me. A verse learned today may rescue someone tomorrow. I thank the Lord for every faithful teacher who placed the Word in me, and I place it in others. This Book is not an ornament; it is bread, light and sword. I treasure it above comfort, above fame and above ease. Today I take another verse into my heart. Thank You, Lord, for Your Word! Hallelujah!
+
+**Scriptural foundation:** Psalm 119:11; Psalm 119:50; Psalm 119:162; Psalm 119:114.
+
+### Thursday 19 August 2027
+
+*WABV-LW-234 · Day 234 of 368 · 152 words*
+
+I live a life worthy of the calling I have received! Whatever happens, I conduct myself in a manner worthy of the gospel of Christ. I walk worthy of God, who calls me into His own Kingdom and glory. I pray that He may count me worthy and that by His power He may bring to fruition every good purpose of mine and every act prompted by my faith. Having been chosen, I now choose to match my steps to my name. I decline half-hearted discipleship. I decline the idea that private belief can exist without public behaviour. In the workplace, in the classroom, in the supermarket and online, I represent the King. My words, my habits and my kindness are His letter, read by many. I stumble sometimes, and grace lifts me. I rise and walk on. Today I walk with dignity and humility. Thank You, Lord, for calling me! Hallelujah!
+
+**Scriptural foundation:** Ephesians 4:1; Philippians 1:27; 1 Thessalonians 2:12; 2 Thessalonians 1:11.
+
+### Friday 20 August 2027
+
+*WABV-LW-235 · Day 235 of 368 · 152 words*
+
+The gracious hand of my God is upon me! Like Ezra, I have set my heart to study the Word of the Lord, to practise it and to teach its statutes. Because of the good hand of God on Nehemiah, the king granted what he asked. The Lord will bring His purpose for me to completion; His love lasts for ever, and He never drops what His hands have made. He holds my right hand, and He tells me not to be afraid, because He is my helper. I decline the thought that I am working alone. His favour opens doors that I could never force. His hand also guides, restrains and shields. Studying, practising and teaching is a pattern for my days, and I want to give my heart wholly to it. Today I will move forward in the confidence of His grace. Thank You, Lord, for Your steady hand! Hallelujah!
+
+**Scriptural foundation:** Ezra 7:9–10; Nehemiah 2:8; Psalm 138:8; Isaiah 41:13.
+
+### Saturday 21 August 2027
+
+*WABV-LW-236 · Day 236 of 368 · 151 words*
+
+The Lord will guide me always; He will satisfy my needs in a sun-scorched land and will strengthen my frame, and I will be like a well-watered garden, like a spring whose waters never fail! My life will be like a watered garden, and I will sorrow no more. He is the fountain that makes gardens flourish, a well of flowing water. Whoever drinks the water He gives will never thirst; it will become in them a spring of water welling up to eternal life. I let His streams reach my roots. Where I was barren, there is fruit; where I was brittle, there is bending; where I was parched, there is peace. A garden does not make itself; it is tended. I welcome the Gardener, with His pruning shears and His patient hands. Today my soul is green, and my heart is full. Thank You, Lord, for watering me! Hallelujah!
+
+**Scriptural foundation:** Isaiah 58:11; Jeremiah 31:12; Song of Songs 4:15; John 4:14.
+
+### Sunday 22 August 2027
+
+*WABV-LW-237 · Day 237 of 368 · 156 words*
+
+I contend for the faith that was once for all entrusted to God's holy people! I fight the good fight of the faith, and I take hold of the eternal life to which I was called. I have fought the good fight, I have finished the race, I have kept the faith. I stand firm in one spirit, striving together as one for the faith of the gospel. I decline to surrender the ground that Jesus has won. I guard the good deposit that was entrusted to me. I know what I believe, and I know why. I speak with gentleness and respect, but I do not apologise for the gospel. My faith is not private nostalgia; it is a living conviction. I hold it with both hands and I pass it on. Whatever pressure comes, I will remain faithful. Today I run my race with joy. Thank You, Lord, for the strength to stand! Hallelujah!
+
+**Scriptural foundation:** Jude 1:3; 1 Timothy 6:12; 2 Timothy 4:7; Philippians 1:27.
+
+### Monday 23 August 2027
+
+*WABV-LW-238 · Day 238 of 368 · 151 words*
+
+Show me Your glory, I pray, and let all Your goodness pass before me! And I, with unveiled face, contemplate the Lord's glory, and I am being transformed into His image with ever-increasing glory, which comes from the Lord, who is the Spirit. One thing I ask of the Lord, this only do I seek: that I may dwell in His house all the days of my life, to gaze on the beauty of the Lord and to seek Him in His temple. I behold, and I am changed. As the moon shines with borrowed light, so my face is brightened by His. May the Lord make His face shine on me and be gracious to me. In worship, in Scripture and in creation, I glimpse Him. Every glimpse draws me in. Today I look up, I linger and I give thanks. Thank You, Lord, for showing me Your goodness! Hallelujah!
+
+**Scriptural foundation:** Exodus 33:18–19; 2 Corinthians 3:18; Psalm 27:4; Numbers 6:25.
+
+### Tuesday 24 August 2027
+
+*WABV-LW-239 · Day 239 of 368 · 158 words*
+
+Well done, good and faithful servant! You have been faithful with a few things; I will put you in charge of many things. Come and share your master's happiness! I want to hear those words. I am a steward of what He has entrusted to me: time, talent, relationships, resources and the gospel. It is required of stewards that they be found faithful. A faithful person will be richly blessed. I decline both the fear that buries my gift and the pride that inflates it. I invest, I work, I learn and I give. I do not compare my share with another's; I tend my own. What He gives me is not for hoarding but for multiplying. Little by little, day by day, small acts of faithfulness add up to a life well spent. When the Master returns, I want to be found working and watching. Today I will steward well. Thank You, Lord, for trusting me! Hallelujah!
+
+**Scriptural foundation:** Matthew 25:21; Luke 19:17; 1 Corinthians 4:2; Proverbs 28:20.
+
+### Wednesday 25 August 2027
+
+*WABV-LW-240 · Day 240 of 368 · 150 words*
+
+Ask Me, He says, and I will reply and show you great and hidden things you have never known! He promises to answer those who call, to stay with them in distress, to rescue them and to honour them. Before they call, I will answer; while they are still speaking, I will hear. When trouble comes, I call, and He rescues me, and I give Him honour. He answers by Scripture, by peace, by circumstances, by people and by His quiet presence. Sometimes the answer is yes, sometimes it is wait and sometimes it is a better way than I asked. I keep calling. I keep listening. I keep trusting. His answers are not always dramatic, but they are always wise. A prayer I whispered long ago may be answered today. Expectation fills my morning. Today I call, and I wait with joy. Thank You, Lord, for hearing me! Hallelujah!
+
+**Scriptural foundation:** Jeremiah 33:3; Psalm 91:15; Isaiah 65:24; Psalm 50:15.
+
+### Thursday 26 August 2027
+
+*WABV-LW-241 · Day 241 of 368 · 155 words*
+
+Who will bring any charge against those whom God has chosen? It is God who justifies, and it is Christ Jesus who died, who was raised and who is at the right hand of God interceding for me! I, even I, am He who blots out your transgressions, for My own sake, and remembers your sins no more. He does not treat me as my sins deserve or repay me according to my iniquities. If my heart condemns me, God is greater than my heart, and He knows everything. The verdict has been given, and it is mercy. I learn from my failures without being ruled by them. I apologise where it is needed and then I move on. I thank Him for the courage to begin again. I cannot undo the past, but I can walk in freedom now. Today I forgive myself as God has forgiven me. Thank You, Jesus, my advocate! Hallelujah!
+
+**Scriptural foundation:** Romans 8:33–34; Isaiah 43:25; Psalm 103:10; 1 John 3:20.
+
+### Friday 27 August 2027
+
+*WABV-LW-242 · Day 242 of 368 · 154 words*
+
+I rejoice with those who rejoice, and I mourn with those who mourn! When the shepherd finds the lost sheep, he calls his friends and neighbours and says, Rejoice with me. I celebrate the successes of others without envy, and I carry their sorrows with tenderness. I am glad, and I rejoice with you all, Paul says, and I want to join that chorus. Nothing gives me greater joy than to hear that my children are walking in the truth. When a friend is promoted, engaged, healed or restored, I clap. When a friend is bereaved, ill or fearful, I sit beside them. Presence is more precious than advice. Joy shared is joy multiplied, and grief shared is grief divided. In the family of faith, every triumph is a family triumph, and every loss a family loss. Today I will celebrate somebody and comfort somebody. Thank You, Lord, for the gift of community! Hallelujah!
+
+**Scriptural foundation:** Romans 12:15; Luke 15:6; Philippians 2:17–18; 3 John 1:4.
+
+### Saturday 28 August 2027
+
+*WABV-LW-243 · Day 243 of 368 · 152 words*
+
+I make it my ambition to lead a quiet life, to mind my own business and to work with my hands, so that my daily life may win the respect of outsiders and I will not be dependent on anybody! Better a dry crust with peace and quiet than a house full of feasting with strife. Better the little that the righteous have than the wealth of many wicked. I have learned the secret of being content in any and every situation. I savour small things: a walk at dusk, a quiet kitchen, a friend's laugh and an unhurried prayer. My life may look unremarkable, but heaven is not unimpressed. Calm is not a lack of ambition; it is ambition redirected toward what lasts. I reduce my commitments and increase my attention. Today I will do my work well, go home and rest. Thank You, Lord, for the gift of simplicity! Hallelujah!
+
+**Scriptural foundation:** 1 Thessalonians 4:11–12; Proverbs 17:1; Psalm 37:16; Philippians 4:12.
+
+### Sunday 29 August 2027
+
+*WABV-LW-244 · Day 244 of 368 · 145 words*
+
+I will not discard my confidence, because a rich prize waits for it! Staying power is what I need, so that once I have done what God asks, I collect everything He pledged. When the first believers prayed, their room shook, the Spirit filled them and they proclaimed God's message with courage. In the day I called, You answered me; You made me bold and stouthearted. I pray, as Paul asked, that I will fearlessly make known the mystery of the gospel and declare it fearlessly, as I should. I decline the silence of embarrassment. When I am nervous, I breathe a prayer, and boldness rises. When I am corrected, I accept it graciously. I am not defined by timidity or by bravado, but by trust. Today I speak when I should and I act when I must. Thank You, Lord, for holy boldness! Hallelujah!
+
+**Scriptural foundation:** Hebrews 10:35–36; Acts 4:31; Psalm 138:3; Ephesians 6:19–20.
+
+### Monday 30 August 2027
+
+*WABV-LW-245 · Day 245 of 368 · 155 words*
+
+How lovely is Your dwelling place, Lord Almighty! My soul yearns, even faints, for the courts of the Lord; my heart and my flesh cry out for the living God. I rejoiced with those who said to me, Let us go to the house of the Lord. The house of God is not a duty but a delight. A day in Your courts is better than a thousand elsewhere. I am happy to sing, to pray, to listen, to serve and to greet. I decline the habit of drifting away. I look for the person sitting alone and I welcome them. I come with an open heart, expecting to meet the Lord. I leave with a lighter step and a firmer faith. Even when the gathering is small, heaven is present, and angels join the song. Today I love the people of God and the presence of God. Thank You, Lord, for Your house! Hallelujah!
+
+**Scriptural foundation:** Psalm 84:1–2; Psalm 122:1; Psalm 27:4; Hebrews 10:25.
+
+### Tuesday 31 August 2027
+
+*WABV-LW-246 · Day 246 of 368 · 151 words*
+
+In all my ways I submit to Him, and He makes my paths straight! I will go before you and will level the mountains; I will break down gates of bronze and cut through bars of iron, says the Lord. Lead me, Lord, in Your righteousness; make Your way straight before me. A person who delights in the Lord has steps that He steadies. I do not always see how He is working, but I see that He is. Obstacles that look insurmountable are only opportunities for Him to show His power. I decline panic about closed doors, because the One who closes them is also the One who opens better ones. I stay humble, I stay prayerful and I stay moving. Straight does not always mean short, but it always means safe. Today I walk with confidence in the God who leads. Thank You, Lord, for ordering my steps! Hallelujah!
+
+**Scriptural foundation:** Proverbs 3:6; Isaiah 45:2; Psalm 5:8; Psalm 37:23.
+
+## September 2027
+
+### Wednesday 1 September 2027
+
+*WABV-LW-247 · Day 247 of 368 · 155 words*
+
+The Lord Almighty is with me; the God of Jacob is my fortress! God is in her citadels; He has shown Himself to be her fortress. The Lord is good, a refuge in times of trouble, and He cares for those who trust in Him. He is my loving God and my fortress, my stronghold and my deliverer, my shield, in whom I take refuge. I decline the notion that I must defend myself alone. Within these walls, I am protected from the storm. Within these walls, I am free to rest, to heal and to plan. I stand inside His strength, and from there I step out to serve. The fortress is not a hiding place for cowards; it is a base for those who are sent. When enemies gather, I retreat into His presence, and I come out refreshed. Today I live as one who is guarded. Thank You, Lord, my fortress! Hallelujah!
+
+**Scriptural foundation:** Psalm 46:7; Psalm 48:3; Nahum 1:7; Psalm 144:2.

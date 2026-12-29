@@ -2,12 +2,12 @@
  "errors": [],
  "warnings": [
   "Day 188: possible American spelling 'fulfilled'",
-  "145 days not yet written (first missing: Day 224)"
+  "121 days not yet written (first missing: Day 248)"
  ],
  "coverage": {
   "required": 368,
-  "written": 223,
-  "missing_count": 145,
+  "written": 247,
+  "missing_count": 121,
   "first": "2026-12-29",
   "last": "2027-12-31"
  },
