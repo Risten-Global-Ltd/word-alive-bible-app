@@ -37,3 +37,6 @@ The `site/` folder is the finished deploy package, served by Cloudflare Workers 
 - `content/affirmations/` holds the independent affirmation collection: `batches/` (source), `master.json`, `schedule.json`, `app.json` (embedded in the app), `verification-report.json` and the Markdown manuscript. One affirmation per local calendar day, 29 Dec 2026 to 31 Dec 2027 (368). Days 1-7 are owner-supplied and await owner confirmation.
 - Rebuild and verify: `python3 tools/build_affirmations.py -v [--eo PATH_TO_EO_TEXT]`, then `python3 tools/build.py && python3 tools/make_deploy.py`.
 - Nothing on this branch is live. Production (`main`, wabv.eobibles.com) changes only on the owner's explicit "Deploy".
+
+## WABV plum identity (branch `wabv-plum-identity`, preview only)
+A distinct WABV look, separate from EO Bibles: royal plum, warm ivory, champagne gold, soft charcoal. Cormorant (display italics), Newsreader (reading), Hanken Grotesk (interface), all self-hosted in `deploy/fonts`. Home is a plum dawn masthead; the affirmation page is an immersive reading page with a botanical header, drop cap, scriptural foundation and Listen/Copy/Share/Favourite/Focus. Artwork is drawn in code; set the `IMGS` entries in `src/app.html` to a URL to swap in a licensed or own photograph. Service worker cache is `wab-v10`.
