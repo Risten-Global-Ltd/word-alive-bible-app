@@ -427,7 +427,7 @@ body{font-feature-settings:"kern","liga";-webkit-font-smoothing:antialiased}
 .pk .pb{box-shadow:none;font-weight:500;font-size:14px;letter-spacing:.01em}
 .pk .pb svg{opacity:.6}
 /* home */
-.hm-hero{background:linear-gradient(180deg,var(--hero1) 0%,var(--hero2) 100%);color:#F8F5EF;padding:0 0 40px;min-height:420px;display:flex;flex-direction:column}
+.hm-hero{background:linear-gradient(180deg,var(--hero1) 0%,var(--hero2) 100%);color:#F8F5EF;padding:0 0 30px;min-height:360px;display:flex;flex-direction:column}
 .hm-hero::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 70% at 78% 8%,rgba(197,171,125,.16),transparent 60%);pointer-events:none}
 .hm-hero .art-img+*{position:relative}
 .hm-bar{padding:calc(10px + env(safe-area-inset-top,0px)) 8px 0 22px}
@@ -435,7 +435,7 @@ body{font-feature-settings:"kern","liga";-webkit-font-smoothing:antialiased}
 .hm-bar .ic{color:#F8F5EF}
 .hm-bar .ic svg{stroke-width:1.3}
 .hm-bar .ic:hover{background:rgba(248,245,239,.12)}
-.hm-glass{flex:1;display:flex;flex-direction:column;justify-content:flex-end;position:relative;z-index:2;margin:0;padding:48px 26px 0;text-align:left;border:0;max-width:40rem}
+.hm-glass{flex:1;display:flex;flex-direction:column;justify-content:flex-end;position:relative;z-index:2;margin:0;padding:24px 26px 0;text-align:left;border:0;max-width:40rem}
 .hm-eye{font-family:var(--ui);font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:#D9C7A1;font-weight:600}
 .hm-gt{justify-content:flex-start;margin:0;display:flex}
 .hm-gt .ic{position:static;margin-left:auto;color:#D9C7A1}
@@ -548,11 +548,68 @@ body{font-feature-settings:"kern","liga";-webkit-font-smoothing:antialiased}
   .tabs button{text-transform:uppercase}
 }
 @media(max-width:379px){.hm-glass q{font-size:1.55rem}}
+
+/* ===== mock-up blend: Today's Reading, quick tiles, Scriptural Foundation, pinned action bar ===== */
+:root{--ivory-t:#FBF8F1}
+.brand{display:inline-flex}.brand,.tabs .rb{align-items:center;gap:10px}
+.mk{width:30px;height:21px;flex:none;fill:none;stroke:var(--champ);stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
+.bw{display:flex;flex-direction:column;align-items:flex-start;line-height:1.15}
+.bw small{font-size:10px;letter-spacing:.06em;font-weight:500;color:rgba(248,245,239,.78)}
+.hm-bar .brand{gap:11px}
+.hm-bar .brand b{font-size:15px;letter-spacing:.3em}
+.hm-ref{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px}
+.hm-glass .vr{font-family:var(--serif-d);font-size:2rem;font-weight:450;letter-spacing:-.01em;text-transform:none;color:#F8F5EF;line-height:1.05}
+.hm-arrow{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid #C5AB7D;display:grid;place-items:center;color:#C5AB7D}
+.hm-arrow svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6}
+.hm-arrow:hover{background:rgba(197,171,125,.16)}
+.hm-glass q{font-size:1.05rem;line-height:1.55;font-weight:400;letter-spacing:0;margin:10px 0 6px;color:rgba(248,245,239,.92);text-wrap:pretty}
+.hm-in{padding-top:22px}
+.hm-q{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.hm-q button{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:10px;padding:16px 4px 14px;min-height:104px;background:var(--ivory-t);border:1px solid var(--line);border-radius:4px;text-align:center}
+.hm-q button:hover{border-color:var(--champ)}
+.hm-q svg{width:26px;height:26px;fill:none;stroke:var(--gold);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.hm-q .l{font-family:var(--ui);font-size:11.5px;line-height:1.25;font-weight:500;color:var(--fg);text-wrap:balance}
+:root[data-mode="night"] .hm-q button{background:var(--surface)}
+@media (prefers-color-scheme: dark){:root:not([data-mode]) .hm-q button{background:var(--surface)}}
+.hm-h{display:flex;align-items:center;gap:14px;margin:30px 0 14px;font-family:var(--serif-d);font-weight:450;font-size:1.35rem;letter-spacing:-.005em}
+.hm-h::after{content:"";flex:0 0 44px;height:2px;background:var(--champ)}
+.hm-tc .go{display:grid;right:14px;bottom:14px;width:30px;height:30px;border-color:#C5AB7D;color:#C5AB7D}
+.hm-tc .tx{right:52px}
+.hm-cont{margin-top:26px}
+.hm-foot{margin-top:26px}
+/* Living Word: foundation box and pinned bar */
+.af-body{padding-bottom:20px}
+.fnd{background:var(--ivory-t);border:1px solid var(--line);border-top:1px solid var(--line);border-radius:4px;padding:18px 20px 12px;margin-top:28px}
+:root[data-mode="night"] .fnd{background:var(--surface)}
+@media (prefers-color-scheme: dark){:root:not([data-mode]) .fnd{background:var(--surface)}}
+.fnd .sec2{font-family:var(--serif-d);font-size:1.2rem;font-weight:450;letter-spacing:0;text-transform:none;color:var(--fg);margin:0 0 10px}
+.fnd .chip{font-family:var(--ui);font-size:14px;font-weight:500;letter-spacing:.01em;margin:0 14px 8px 0;min-height:44px;display:inline-flex;align-items:center}
+.af-acts{position:sticky;bottom:12px;z-index:3;display:flex;justify-content:space-between;gap:0;margin:30px 0 0;padding:6px 6px;background:var(--plum-deep);border-radius:6px;box-shadow:0 6px 22px rgba(36,27,47,.22)}
+.ra{flex:1;width:auto;min-height:60px;justify-content:center;gap:5px;color:#F8F5EF;font-size:10px;letter-spacing:.05em;text-transform:uppercase}
+.ra+.ra{border-left:1px solid rgba(197,171,125,.28)}
+.ra i{width:auto;height:auto;border:0;border-radius:0;background:none;color:#D9C7A1}
+.ra:hover i{background:none}
+.ra[aria-pressed="true"] i{background:none;color:#C5AB7D}
+.ra svg{width:22px;height:22px;stroke-width:1.4}
+.ra[aria-pressed="true"] svg{fill:#C5AB7D}
+.ra:focus-visible{outline-color:#D9C7A1}
+@media(min-width:900px){
+  .hm-q{max-width:46rem}
+  .hm-glass q{font-size:1.2rem;max-width:36rem}
+  .hm-glass .vr{font-size:2.6rem}
+  .tabs .rb .mk{stroke:var(--champ)}
+  .tabs .rb b{color:var(--fg)}
+  .hm-bar .brand{display:none}
+  .af-acts{max-width:34rem;margin-inline:auto}
+}
+@media(max-width:379px){.hm-q{grid-template-columns:repeat(2,1fr)}}
+:root[data-mode="night"] .af-acts{background:#3A2D4A;border:1px solid rgba(197,171,125,.3)}
+@media (prefers-color-scheme: dark){:root:not([data-mode]) .af-acts{background:#3A2D4A;border:1px solid rgba(197,171,125,.3)}}
 </style>
 <button class="skip" id="skip" type="button">Skip to content</button>
 <div class="app" id="app">
   <header class="top gut">
-    <button class="brand" id="bBrand" type="button" aria-label="WABV, Word Alive Bible, go to Home"><b>WABV</b></button>
+    <button class="brand" id="bBrand" type="button" aria-label="WABV, Word Alive Bible, go to Home"><svg viewBox="0 0 40 28" aria-hidden="true" class="mk"><path d="M20 6C16 3 9.5 2.5 3 4v19c6.5-1.5 13-1 17 2 4-3 10.5-3.5 17-2V4c-6.5-1.5-13-1-17 2zM20 6v19"/></svg><b>WABV</b></button>
     <div class="pk" id="pk" role="group" aria-label="Go to a book, chapter or verse" hidden>
       <button type="button" id="bBook" class="pb" aria-haspopup="dialog" aria-expanded="false"><span id="tBook">Genesis</span><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></button>
       <button type="button" id="bChap" class="pb" aria-haspopup="dialog" aria-expanded="false"><span id="tChap">1</span><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></button>
@@ -570,7 +627,7 @@ body{font-feature-settings:"kern","liga";-webkit-font-smoothing:antialiased}
     <button class="ic" id="miniX" type="button" aria-label="Stop listening"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   </div>
   <nav class="tabs" id="tabs" aria-label="Sections">
-    <button class="rb" id="bRail" type="button" aria-label="WABV, Word Alive Bible, go to Home"><b>WABV</b></button>
+    <button class="rb" id="bRail" type="button" aria-label="WABV, Word Alive Bible, go to Home"><svg viewBox="0 0 40 28" aria-hidden="true" class="mk"><path d="M20 6C16 3 9.5 2.5 3 4v19c6.5-1.5 13-1 17 2 4-3 10.5-3.5 17-2V4c-6.5-1.5-13-1-17 2zM20 6v19"/></svg><b>WABV</b></button>
     <button data-t="home" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9a1 1 0 0 1-1 1h-4v-6H9v6H5a1 1 0 0 1-1-1z"/></svg><span>Home</span></button>
     <button data-t="read" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.5-5-2-8-1.5V19c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5V4.5C17 4 14 4.5 12 6zM12 6v14"/></svg><span>Bible</span></button>
     <button data-t="daily" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18h16M7 18a5 5 0 0 1 10 0M12 5v3M4.5 10.5L6.5 12M19.5 10.5L17.5 12"/></svg><span>Daily Word</span></button>
@@ -910,7 +967,7 @@ function renderHome(){
   var w=el("div","hm");
   var todayEl=null;var hero=el("section","hm-hero");hero.setAttribute("aria-label","The Living Word");hero.insertAdjacentHTML("afterbegin",heroArt());
   var bar=el("div","hm-bar");
-  var br=el("button","brand");br.type="button";br.setAttribute("aria-label","WABV, Word Alive Bible, go to Home");br.innerHTML="<b>WABV</b>";br.onclick=function(){main.scrollTop=0};bar.appendChild(br);bar.appendChild(el("span","sp"));
+  var br=el("button","brand");br.type="button";br.setAttribute("aria-label","WABV Word Alive Bible Version, go to Home");br.innerHTML='<svg viewBox="0 0 40 28" aria-hidden="true" class="mk"><path d="M20 6C16 3 9.5 2.5 3 4v19c6.5-1.5 13-1 17 2 4-3 10.5-3.5 17-2V4c-6.5-1.5-13-1-17 2zM20 6v19"/></svg><span class="bw"><b>WABV</b> <small>Word Alive Bible Version</small></span>';br.onclick=function(){main.scrollTop=0};bar.appendChild(br);bar.appendChild(el("span","sp"));
   bar.appendChild(btn("ic","search","",function(){setTab("study","find");var q=document.getElementById("q");if(q)q.focus()},"Search the Bible"));
   bar.appendChild(btn("ic","gear","",settingsSheet,"Reading settings"));
   hero.appendChild(bar);
@@ -927,7 +984,7 @@ function renderHome(){
     var acts=el("div","hm-acts");
     if(S.tct==="s"&&V){
       var vt=verseText(V.b,V.c,V.v).replace(/\n/g," "),rf=ref(V.b,V.c,V.v),vk=key(V.b,V.c,V.v);
-      pn.appendChild(el("q",null,"\u201C"+vt+"\u201D"));pn.appendChild(el("div","vr",rf+" \u00B7 WABV"));
+      pn.appendChild(el("div","hm-eye","Today\u2019s reading \u00B7 "+shortDate(new Date())+" "+new Date().getFullYear()));var rr=el("div","hm-ref");rr.appendChild(el("div","vr",rf));var ar=btn("hm-arrow","right","",function(){go(V.b,V.c,V.v)},"Read "+rf);rr.appendChild(ar);pn.appendChild(rr);pn.appendChild(el("q",null,"\u201C"+vt+"\u201D"));
       acts.appendChild(btn(null,"head","Listen",function(){listenText([vt],rf,"Today\u2019s Scripture")}));
       var sv=btn(null,"bookmark",S.bm[vk]?"Saved":"Save",function(){if(S.bm[vk])delete S.bm[vk];else S.bm[vk]=Date.now();ss("wab.bm",S.bm);renderHome();toast(S.bm[vk]?"Bookmarked":"Bookmark removed")});acts.appendChild(sv);
       acts.appendChild(btn(null,"share","Share",function(){shareSheet({text:"\u201C"+vt+"\u201D",ref:rf+" \u00B7 WABV",plain:"\u201C"+vt+"\u201D \u2014 "+rf+" (WABV)"})}));
@@ -943,19 +1000,20 @@ function renderHome(){
   }
   hero.appendChild(el("h1","sr","Word Alive Bible"));if(todayEl)hero.appendChild(todayEl);w.appendChild(hero);var inn=el("div","hm-in");w.appendChild(inn);
   var bi=S.pos?bookIdx(S.pos.b):0;if(bi<0)bi=0;var ci=S.pos?S.pos.c-1:0;
-  var three=el("div","hm-3");
-  function row(n,label,fn){var b=el("button");b.type="button";b.innerHTML='<span class="l">'+label+'</span>'+ico("right");b.onclick=fn;three.appendChild(b)}
-  row("01","Read Today\u2019s Word",function(){setTab("daily")});
-  row("02","The Living Word Affirmation",function(){setTab("affirm")});
-  row("03","Listen to Scripture",function(){setTab("audio")});
-  row("04","Study Resources",function(){setTab("study")});
+  var three=el("div","hm-q");
+  var LEAF='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9 6.8 19.7l1-5.9L3.5 9.7l5.9-.8z"/></svg>';
+  function row(ic,label,fn){var b=el("button");b.type="button";b.innerHTML=(ic==="star"?LEAF:ico(ic))+'<span class="l">'+label+'</span>';b.onclick=fn;three.appendChild(b)}
+  row("book","Read Today\u2019s Word",function(){setTab("daily")});
+  row("star","The Living Word Affirmation",function(){setTab("affirm")});
+  row("head","Listen to Scripture",function(){setTab("audio")});
+  row("layers","Study Resources",function(){setTab("study")});
   var ct=el("button","hm-cont");ct.type="button";
   var tx2=el("span","tx");tx2.appendChild(el("em",null,S.pos?"Continue Reading":"Start Reading"));tx2.appendChild(el("b",null,B[bi].n+(B[bi].c.length>1?" "+(ci+1):"")));tx2.appendChild(el("small",null,S.pos?"Pick up where you stopped":"Begin in Genesis"));ct.appendChild(tx2);
   var rs=el("span","rs");rs.appendChild(document.createTextNode(S.pos?"Resume":"Open"));ct.appendChild(rs);
   ct.onclick=function(){go(bi,ci)};
   var T=[["Old Testament","39 Books","ot",[["The Law",0,5],["History",5,17],["Poetry and Wisdom",17,22],["Major Prophets",22,27],["Minor Prophets",27,39]]],
          ["New Testament","27 Books","nt",[["Gospels and Acts",39,44],["Letters",44,65],["Revelation",65,66]]]];
-  var row2=el("div","hm-tt");inn.appendChild(row2);var panel=el("div");inn.appendChild(panel);var cards=[];
+  inn.appendChild(three);inn.appendChild(el("h2","hm-h","Explore Scripture"));var row2=el("div","hm-tt");inn.appendChild(row2);var panel=el("div");inn.appendChild(panel);var cards=[];
   function fill(){
     cards.forEach(function(c,i){c.setAttribute("aria-expanded",S.ot===i)});panel.replaceChildren();
     if(S.ot<0)return;var pn2=el("div","hm-panel");
@@ -969,7 +1027,7 @@ function renderHome(){
     var g=el("span","go");g.innerHTML='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2l4 4-4 4"/></svg>';c.appendChild(g);
     c.onclick=function(){S.ot=S.ot===i?-1:i;fill()};row2.appendChild(c);cards.push(c)});
   fill();
-  inn.appendChild(ct);inn.appendChild(three);
+  inn.appendChild(ct);
   inn.appendChild(el("div","hm-foot","66 books \u00B7 1,189 chapters"));
   main.replaceChildren(w);
 }
@@ -1015,7 +1073,7 @@ function affArt(){
 }
 function affBody(x,box){
   var a=el("div","aff");x.b.split(/\n+/).forEach(function(par){a.appendChild(el("p",null,par))});box.appendChild(a);
-  var f=el("div","fnd");f.appendChild(el("div","sec2","Scriptural foundation"));
+  var f=el("div","fnd");f.appendChild(el("div","sec2","Scriptural Foundation"));
   x.r.forEach(function(r){var c=el("button","chip",r);c.type="button";c.onclick=function(){var q=document.querySelector(".focus");if(q)q.remove();openRef(r)};f.appendChild(c)});a.appendChild(f);
 }
 function focusMode(x){
