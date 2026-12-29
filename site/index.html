@@ -274,11 +274,31 @@ textarea.nta{width:100%;min-height:120px;border-radius:12px;border:1px solid var
 .hm-sh button+button{border-left:1px solid var(--line)}
 .hm-sh svg{width:20px;height:20px;stroke:var(--gold);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .hm-foot{margin:26px 0 0;text-align:center;font-size:12px;color:var(--muted);letter-spacing:.06em}
+@media(max-width:899px){
+  .hm-hero{padding-bottom:88px}
+  .hm-ttl h1{font-size:clamp(3rem,13vw,4.6rem);margin:10px 0 8px}
+  .hm-glass{margin-top:6px;padding-top:10px}
+  .hm-ttl{padding-top:14px}
+}
 @media(min-width:900px){
-  .hm-ttl{padding-top:64px}
-  .hm-hero{padding-bottom:150px}
-  .hm-3,.hm-in{max-width:40rem}
-  .hm-tc{height:220px}
+  .hm-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;padding-bottom:84px}
+  .hm-bar,.hm-slim{grid-column:1 / -1}
+  .hm-ttl{padding:6px 24px 0 40px;text-align:left}
+  .hm-ttl h1{font-size:clamp(3.4rem,5.2vw,5rem);margin:10px 0 8px}
+  .hm-ttl h1 .the{margin-bottom:8px}
+  .hm-glass{margin:0;max-width:none;padding:6px 40px 0 24px}
+  .hm-glass::before{margin:0 0 4px}
+  .hm-gt{justify-content:flex-start}
+  .hm-glass{text-align:left}
+  .hm-acts{justify-content:flex-start;margin-left:-12px}
+  .hm-gt .ic{right:24px}
+  .hm-glass q{font-size:1.4rem}
+  .hm-hills{height:76px}
+  .hm-3{max-width:62rem;display:grid;grid-template-columns:1fr 1fr;column-gap:56px;margin-top:2px}
+  .hm-in{max-width:62rem}
+  .hm-cont{margin-top:18px;padding-bottom:20px}
+  .hm-h{margin:22px 0 12px}
+  .hm-tc{height:200px}
 }
 
 /* daily word, affirmations, audio, study */
