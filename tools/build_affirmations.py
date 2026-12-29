@@ -8,7 +8,7 @@ bible=json.load(open('data/bible.json',encoding='utf-8'))
 names={b['n'].lower():i for i,b in enumerate(bible)}
 names['psalm']=names['psalms']
 REF=re.compile(r'^((?:[123] )?[A-Za-z]+(?: [A-Za-z]+)*) (\d+)(?::(\d+)(?:[\u2013-](\d+))?)?$')
-AMER=re.compile(r"\b(honor\w*|favor\w*|color\w*|savior\w*|neighbor\w*|labor\w*|center\w*|behavior\w*|fulfill(?:s|ed|ing|ment)?|defense|program\b|judgment\w*|realiz\w*|recogniz\w*|organiz\w*|emphasiz\w*|civiliz\w*|criticiz\w*|prioritiz\w*|energiz\w*|utiliz\w*|harbor\w*|vigor\w*|rumor\w*|flavor\w*|armor\w*|splendor\w*|endeavor\w*|humor\w*|candor\w*|ardor\w*|valor\w*|theater|meter|gray|toward|practice[sd]?\b(?<=practiced))\b",re.I)
+AMER=re.compile(r"\b(honor\w*|favor\w*|color\w*|savior\w*|neighbor\w*|labor\w*|center\w*|behavior\w*|fulfill\b|fulfills\b|fulfillment|defense|program\b|judgment\w*|realiz\w*|recogniz\w*|organiz\w*|emphasiz\w*|civiliz\w*|criticiz\w*|prioritiz\w*|energiz\w*|utiliz\w*|harbor\w*|vigor\w*|rumor\w*|flavor\w*|armor\w*|splendor\w*|endeavor\w*|humor\w*|candor\w*|ardor\w*|valor\w*|theater|meter|gray|practice[sd]?\b(?<=practiced))\b",re.I)
 # toward and judgment and practiced are accepted British forms, so they are removed below
 ALLOW={'toward','judgment','judgments','practiced','practice','practices','program'}
 BAD_THEOLOGY=re.compile(r"\b(i am a god|little gods|god is my servant|force god|demand from god|name it and claim|you can have anything)\b",re.I)

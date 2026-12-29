@@ -13,7 +13,7 @@
   "voice": "first-person, revelation-driven declarations",
   "titles": "none"
  },
- "status": "in progress",
+ "status": "complete",
  "batches": [
   "batch-01.json",
   "batch-02.json",
@@ -29,7 +29,8 @@
   "batch-12.json",
   "batch-13.json",
   "batch-14.json",
-  "batch-15.json"
+  "batch-15.json",
+  "batch-16.json"
  ],
  "owner_benchmark": {
   "days": [

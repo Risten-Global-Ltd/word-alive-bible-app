@@ -1,15 +1,12 @@
 {
  "errors": [],
  "warnings": [
-  "Day 188: possible American spelling 'fulfilled'",
-  "Day 336: possible American spelling 'fulfilling'",
-  "25 days not yet written (first missing: Day 344)",
   "Days 250 and 286 share wording (Jaccard 0.08)"
  ],
  "coverage": {
   "required": 368,
-  "written": 343,
-  "missing_count": 25,
+  "written": 368,
+  "missing_count": 0,
   "first": "2026-12-29",
   "last": "2027-12-31"
  },
