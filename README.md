@@ -30,3 +30,10 @@ The `site/` folder is the finished deploy package, served by Cloudflare Workers 
 - Build command: leave empty. Deploy command: `npx wrangler deploy`.
 - Custom domain: Worker > Settings > Domains & Routes > Add > Custom domain > `wabv.eobibles.com`.
 - After changing `src/app.html`, run `python3 tools/build.py && python3 tools/make_deploy.py`, commit `site/` and push.
+
+## Risten Premium Interface and The Living Word Daily Affirmations (branch `premium-interface-and-affirmations`)
+
+- `src/app.html` is now the Risten Premium Interface (navy / gold / ivory, Day-Sepia-Night themes, five-tab bar, left rail on desktop, self-hosted fonts in `deploy/fonts`, read-aloud player, share-as-image, Study hub, Plans).
+- `content/affirmations/` holds the independent affirmation collection: `batches/` (source), `master.json`, `schedule.json`, `app.json` (embedded in the app), `verification-report.json` and the Markdown manuscript. One affirmation per local calendar day, 29 Dec 2026 to 31 Dec 2027 (368). Days 1-7 are owner-supplied and await owner confirmation.
+- Rebuild and verify: `python3 tools/build_affirmations.py -v [--eo PATH_TO_EO_TEXT]`, then `python3 tools/build.py && python3 tools/make_deploy.py`.
+- Nothing on this branch is live. Production (`main`, wabv.eobibles.com) changes only on the owner's explicit "Deploy".
