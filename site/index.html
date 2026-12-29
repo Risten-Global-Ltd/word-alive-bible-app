@@ -419,12 +419,32 @@ textarea.nta{width:100%;min-height:120px;border-radius:12px;border:1px solid var
 .rule{background:var(--champ);height:1px}
 .player .now{font-family:var(--brand);font-style:italic;font-weight:500;font-size:2.2rem}
 .ctl .ic{border-color:var(--gold);color:var(--gold)}
+
+.pk{display:flex;align-items:center;gap:2px;min-width:0;flex:0 1 auto}
+.pk[hidden]{display:none}
+.pk .pb{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 10px;margin-right:4px;font-size:14px;font-weight:600;letter-spacing:.02em;color:inherit;min-width:0;border-radius:6px;box-shadow:inset 0 -1px 0 var(--champ)}
+.pk .pb span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pk #bBook{flex:0 1 auto}
+.pk .pb svg{flex:none;transition:transform .15s}
+.pk .pb[aria-expanded="true"]{background:rgba(255,255,255,.14)}
+.pk .pb[aria-expanded="true"] svg{transform:rotate(180deg)}
+.pk .s{display:none}
+@media(max-width:479px){.pk .pb{min-width:44px;justify-content:center}.pk .l{display:none}.pk .s{display:inline}.pk .pb{padding:0 6px;margin-right:2px}}
+@media(min-width:900px){.pk .pb[aria-expanded="true"]{background:var(--surface2)}}
+.pop{position:fixed;z-index:45;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:12px;box-shadow:0 18px 50px rgba(20,8,38,.38);overflow-y:auto;padding:12px 14px 16px;overscroll-behavior:contain}
+.pop .sec2:first-child{margin-top:2px}
+.pop .grid.ch{grid-template-columns:repeat(auto-fill,minmax(48px,1fr))}
+.pop .gt{margin-top:0}
 </style>
 <button class="skip" id="skip" type="button">Skip to content</button>
 <div class="app" id="app">
   <header class="top gut">
     <button class="brand" id="bBrand" type="button" aria-label="WABV, Word Alive Bible, go to Home"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x=".5" y=".5" width="39" height="39" rx="9" fill="#2A1245" stroke="#C9A96A" stroke-opacity=".55"/><path d="M20 13c-2.6-1.8-6-2.4-9.5-1.8v15.6c3.5-.6 6.9 0 9.5 1.8 2.6-1.8 6-2.4 9.5-1.8V11.2C26 10.6 22.6 11.2 20 13zM20 13v15.6" fill="none" stroke="#C9A96A" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg></button>
-    <button class="pill" id="bGo" type="button" aria-label="Go to a book and chapter" hidden><span id="tGo">Genesis 1</span><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></button>
+    <div class="pk" id="pk" role="group" aria-label="Go to a book, chapter or verse" hidden>
+      <button type="button" id="bBook" class="pb" aria-haspopup="dialog" aria-expanded="false"><span id="tBook">Genesis</span><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></button>
+      <button type="button" id="bChap" class="pb" aria-haspopup="dialog" aria-expanded="false"><span id="tChap">1</span><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></button>
+      <button type="button" id="bVerse" class="pb" aria-label="Choose a verse" aria-haspopup="dialog" aria-expanded="false"><span class="l">Verse</span><span class="s" aria-hidden="true">V</span><svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></button>
+    </div>
     <p class="htitle" id="hTitle" hidden></p>
     <span class="sp"></span>
     <button class="ic" id="bSearch" type="button" aria-label="Search the Bible"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg></button>
@@ -517,7 +537,53 @@ document.getElementById("bBrand").onclick=home;
 document.getElementById("skip").onclick=function(){main.focus()};
 document.getElementById("bSearch").onclick=function(){setTab("study","find");var q=document.getElementById("q");if(q)q.focus()};
 document.getElementById("bMenu").onclick=function(){menuSheet()};
-document.getElementById("bGo").onclick=function(){gotoSheet()};
+/* book, chapter and verse pickers: small panels under the header, the reader stays open */
+var popClose=null,popAnchor=null;
+function closePop(){if(popClose)popClose(false)}
+function popover(anchor,label,wide,build){
+  if(popClose&&popAnchor===anchor){popClose(true);return}
+  closePop();
+  var p=el("div","pop");p.setAttribute("role","dialog");p.setAttribute("aria-label",label);document.body.appendChild(p);
+  var top=document.querySelector(".top").getBoundingClientRect().bottom+4,r=anchor.getBoundingClientRect(),vw=window.innerWidth,w=Math.min(wide,vw-16);
+  p.style.width=w+"px";p.style.top=top+"px";p.style.left=Math.max(8,Math.min(r.left,vw-w-8))+"px";p.style.maxHeight=Math.max(200,window.innerHeight-top-72)+"px";
+  anchor.setAttribute("aria-expanded","true");popAnchor=anchor;
+  function out(e){if(!p.contains(e.target)&&!anchor.contains(e.target))close(false)}
+  function esc(e){if(e.key==="Escape"){e.stopPropagation();close(true)}}
+  function close(refocus){document.removeEventListener("pointerdown",out,true);document.removeEventListener("keydown",esc,true);window.removeEventListener("resize",rs);p.remove();anchor.setAttribute("aria-expanded","false");popClose=null;popAnchor=null;if(refocus)anchor.focus()}
+  function rs(){close(false)}
+  popClose=close;document.addEventListener("pointerdown",out,true);document.addEventListener("keydown",esc,true);window.addEventListener("resize",rs);
+  var first=build(p,close);if(first&&first.focus)first.focus();
+}
+function pkBook(){
+  popover(document.getElementById("bBook"),"Choose a book",440,function(p,close){
+    var inp=document.createElement("input");inp.className="gt";inp.type="search";inp.placeholder="Type a passage, such as John 3:16";inp.setAttribute("aria-label","Go to a passage");inp.autocomplete="off";
+    var msg=el("div","cnt");msg.setAttribute("role","status");
+    inp.addEventListener("keydown",function(e){if(e.key==="Enter"){var q=parseRefQ(inp.value);if(q){close(false);go(q.b,q.c,q.hv?q.v:0)}else msg.textContent="Try a book, chapter and verse, such as Romans 8:28."}});
+    p.appendChild(inp);p.appendChild(msg);var cur=null;
+    [["Old Testament",0,OT],["New Testament",OT,B.length]].forEach(function(g){
+      p.appendChild(el("div","sec2",g[0]));var gg=el("div","grid");
+      for(var i=g[1];i<g[2];i++){(function(i){var b=el("button",null,B[i].n);b.type="button";if(i===S.bi){b.setAttribute("aria-current","true");cur=b}b.onclick=function(){close(false);go(i,0,0);pkChap()};gg.appendChild(b)})(i)}
+      p.appendChild(gg)});
+    if(cur)setTimeout(function(){cur.scrollIntoView({block:"nearest"})},0);
+    return inp;
+  });
+}
+function pkChap(){
+  popover(document.getElementById("bChap"),"Choose a chapter of "+B[S.bi].n,360,function(p,close){
+    p.appendChild(el("div","sec2","Chapters in "+B[S.bi].n));var gr=el("div","grid ch"),cur=null;
+    for(var i=0;i<B[S.bi].c.length;i++){(function(i){var b=el("button",null,String(i+1));b.type="button";b.setAttribute("aria-label",B[S.bi].n+" chapter "+(i+1));if(i===S.ci){b.setAttribute("aria-current","true");cur=b}b.onclick=function(){close(true);go(S.bi,i,0)};gr.appendChild(b)})(i)}
+    p.appendChild(gr);return cur||gr.firstChild;
+  });
+}
+function pkVerse(){
+  popover(document.getElementById("bVerse"),"Choose a verse in "+B[S.bi].n+" "+(S.ci+1),360,function(p,close){
+    p.appendChild(el("div","sec2","Verses in "+B[S.bi].n+" "+(S.ci+1)));var gr=el("div","grid ch");
+    B[S.bi].c[S.ci].forEach(function(it){var v=it[0];if(!v)return;var b=el("button",null,String(v));b.type="button";b.setAttribute("aria-label",B[S.bi].n+" "+(S.ci+1)+":"+v);
+      b.onclick=function(){close(false);var t=main.querySelector('.vs[data-v="'+v+'"]');if(t){t.scrollIntoView({block:"center"});t.classList.remove("flash");void t.offsetWidth;t.classList.add("flash");t.focus({preventScroll:true})}};gr.appendChild(b)});
+    p.appendChild(gr);return gr.firstChild;
+  });
+}
+document.getElementById("bBook").onclick=pkBook;document.getElementById("bChap").onclick=pkChap;document.getElementById("bVerse").onclick=pkVerse;
 function gotoSheet(cb,title){
   cb=cb||function(b,c,v){go(b,c,v)};
   sheet(title||"Go to",function(body,close){
@@ -1114,9 +1180,10 @@ function renderRefs(){
 function render(top){
   document.getElementById("app").classList.toggle("homeview",S.tab==="home");document.getElementById("app").classList.toggle("affview",S.tab==="affirm");
   [].forEach.call(document.querySelectorAll("#tabs button[data-t]"),function(b){if(b.dataset.t===S.tab)b.setAttribute("aria-current","page");else b.removeAttribute("aria-current")});
-  var pill=document.getElementById("bGo"),ttl=document.getElementById("hTitle");
-  if(S.tab==="read"){pill.hidden=false;ttl.hidden=true;document.getElementById("tGo").textContent=B[S.bi].n+" "+(S.ci+1);pill.setAttribute("aria-label",B[S.bi].n+" "+(S.ci+1)+", choose another book or chapter")}
-  else{pill.hidden=true;ttl.hidden=false;ttl.textContent={daily:"Daily Word",affirm:"Living Word",audio:"Listen",study:"Study"}[S.tab]||""}
+  var pk=document.getElementById("pk"),ttl=document.getElementById("hTitle");closePop();
+  if(S.tab==="read"){pk.hidden=false;ttl.hidden=true;document.getElementById("tBook").textContent=B[S.bi].n;document.getElementById("tChap").textContent=S.ci+1;
+    document.getElementById("bBook").setAttribute("aria-label","Book: "+B[S.bi].n+", choose another book");document.getElementById("bChap").setAttribute("aria-label","Chapter "+(S.ci+1)+", choose another chapter")}
+  else{pk.hidden=true;ttl.hidden=false;ttl.textContent={daily:"Daily Word",affirm:"Living Word",audio:"Listen",study:"Study"}[S.tab]||""}
   if(S.tab==="read")renderRead();else if(S.tab==="daily")renderDaily();else if(S.tab==="affirm")renderAffirm();else if(S.tab==="audio")renderAudio();
   else if(S.tab==="study"){if(S.st==="find")renderFind();else if(S.st==="refs")renderRefs();else if(S.st==="notes")renderNotes();else if(S.st==="plans")renderPlans();else if(S.st==="progress")renderProgress();else renderSaved()}
   else renderHome();
