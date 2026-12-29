@@ -2577,3 +2577,197 @@ I see to it that no bitter root grows up to cause trouble and defile many! I get
 For the joy set before Him, Jesus endured the cross, scorning its shame, and sat down at the right hand of the throne of God, so I fix my eyes on Him and I do not grow weary and lose heart! You make known to me the path of life; You will fill me with joy in Your presence, with eternal pleasures at Your right hand. Jesus says, Now is your time of grief, but I will see you again and you will rejoice, and no one will take away your joy. The Lord your God is with you; He will rejoice over you with singing. A joyful ending is promised. In the meantime, I carry a small piece of that joy into today. It makes me gentle with sorrow and generous with laughter. Joy will have the final say. Today I look ahead with delight. Thank You, Jesus, for enduring the cross for me! Hallelujah!
 
 **Scriptural foundation:** Hebrews 12:2–3; Psalm 16:11; John 16:22; Zephaniah 3:17.
+
+### Saturday 13 November 2027
+
+*WABV-LW-320 · Day 320 of 368 · 152 words*
+
+My life is sustained by every word that God speaks, and I feed on it daily! His promise revives me, and in my suffering it is my comfort. Every word of God proves true, and He is a shield to those who take refuge in Him. People fade like grass, and their glory is like a wildflower, yet the Word of the Lord remains for ever, and this is the Word that was preached to me. I take bread from the table of Scripture before I pick up my phone. I read slowly. I read aloud. I write down what stands out. I obey what I understand. The Word nourishes my thoughts, steadies my moods and shapes my decisions. When I am weak, it strengthens me. When I am tempted, it answers for me. When I am lonely, it keeps me company. Thank You, Lord, for the bread from Your mouth! Hallelujah!
+
+**Scriptural foundation:** Matthew 4:4; Psalm 119:50; Proverbs 30:5; 1 Peter 1:24–25.
+
+### Sunday 14 November 2027
+
+*WABV-LW-321 · Day 321 of 368 · 157 words*
+
+The Lord used to speak to Moses face to face, as one speaks to a friend, and He speaks to me as a friend too! He takes the upright into His confidence. Jesus says that I am His friend if I do what He commands, and that He no longer calls me a servant, because He has made known to me everything He learned from His Father. I belong to the descendants of Abraham, the friend of God. I talk to Him while I walk, while I cook and while I wait in a queue. I tell Him my fears and my funny moments. I listen as He tells me His heart. A friend does not hold back, and neither does He. Friendship with God draws me to friendship with His people. It heals my loneliness and sharpens my purpose. Today I walk close to my Friend. Thank You, Lord Jesus, for calling me Your friend! Hallelujah!
+
+**Scriptural foundation:** Exodus 33:11; Proverbs 3:32; John 15:14–15; Isaiah 41:8.
+
+### Monday 15 November 2027
+
+*WABV-LW-322 · Day 322 of 368 · 149 words*
+
+I place my path in the Lord's hands and trust Him, and He will make my integrity gleam like sunrise and my just cause like the midday sun! I stay calm before the Lord and wait for Him with patience, undisturbed when others prosper by crooked means. God will bring into judgement both the righteous and the wicked, for there is a time for every activity. The vision awaits its appointed time, and it will certainly come. The Lord is eager to show me grace and rises to give me compassion, because justice is part of who He is, and happy are those who wait on Him. I decline revenge, resentment and rushing. I leave the scales in His hands. I keep doing right, keep speaking truth and keep serving. His justice is not late; it is exact. Today I rest in His promise. Thank You, righteous Judge! Hallelujah!
+
+**Scriptural foundation:** Psalm 37:5–7; Ecclesiastes 3:17; Habakkuk 2:3; Isaiah 30:18.
+
+### Tuesday 16 November 2027
+
+*WABV-LW-323 · Day 323 of 368 · 154 words*
+
+I am strengthened with all power according to His glorious might so that I may have great endurance and patience, and give joyful thanks to the Father! I am humble, gentle and patient, bearing with others in love. Whoever is patient has great understanding, but one who is quick-tempered displays folly. May the God who gives endurance and encouragement grant me the same attitude of mind toward others that Christ Jesus had. I take a breath, I say a prayer and I answer gently. Patience in the supermarket queue prepares me for patience at the bedside. Patience with my children trains me for patience with my own failings. I do not rush people or processes that God is shaping. I wait for the fruit. When I am slow to anger, I reflect my Father, who is slow to anger and rich in love. Today I will practise patience with joy. Thank You, Lord! Hallelujah!
+
+**Scriptural foundation:** Colossians 1:11–12; Ephesians 4:2; Proverbs 14:29; Romans 15:5.
+
+### Wednesday 17 November 2027
+
+*WABV-LW-324 · Day 324 of 368 · 155 words*
+
+I was buried with Christ in baptism, and I was raised with Him through faith in the working of God, who raised Him from the dead! Because of His great love for me, God, who is rich in mercy, made me alive with Christ even when I was dead in transgressions, and raised me up with Him and seated me with Him in the heavenly realms. If I have been united with Him in a death like His, I will certainly also be united with Him in a resurrection like His. I have an inheritance that can never perish, spoil or fade, kept in heaven for me. The grave clothes lie folded. I step into the daylight of grace with a fresh name and a fresh calling. My past is buried, my present is alive and my future is kept. Today I walk in resurrection life. Thank You, Lord, for raising me with Christ! Hallelujah!
+
+**Scriptural foundation:** Colossians 2:12; Ephesians 2:4–6; Romans 6:5; 1 Peter 1:3–4.
+
+### Thursday 18 November 2027
+
+*WABV-LW-325 · Day 325 of 368 · 158 words*
+
+Give me an undivided heart, Lord, that I may fear Your name! No one can serve two masters; either I will hate the one and love the other, or I will be devoted to the one and despise the other. I cannot serve both God and money. I come near to God and He comes near to me; I wash my hands and purify my heart. I will give them singleness of heart and action, He says, so that they will always fear Me for their own good. I decline the double life and the shared loyalty. I gather my scattered affections into one stream and direct it toward Him. Simplicity of heart brings clarity: I know where I belong. My choices become easier, my prayers become fuller and my joy becomes deeper. When distractions pull, I return. When I stray, He draws me back. Today I give Him all. Thank You, Lord, for gathering my heart! Hallelujah!
+
+**Scriptural foundation:** Psalm 86:11; Matthew 6:24; James 4:8; Jeremiah 32:39.
+
+### Friday 19 November 2027
+
+*WABV-LW-326 · Day 326 of 368 · 153 words*
+
+The jar of flour was not used up and the jug of oil did not run dry, according to the word of the Lord, and neither will my supply! The lions may grow weak and hungry, but those who seek the Lord lack no good thing. A widow with only a small jar of oil saw it fill every vessel she could borrow. Jesus took seven loaves, gave thanks, broke them and gave them to His disciples, and everyone ate and was satisfied, with seven baskets left over. What is placed in His hands becomes enough. I bring my little, I offer my thanks and I watch Him multiply. I also share what I have, and I find that sharing is the way supply flows. His provision may arrive in unexpected ways and through unexpected people. Today I trust the God who makes a little go a long way. Thank You, Provider! Hallelujah!
+
+**Scriptural foundation:** 1 Kings 17:14–16; Psalm 34:10; 2 Kings 4:2–7; Mark 8:6–8.
+
+### Saturday 20 November 2027
+
+*WABV-LW-327 · Day 327 of 368 · 158 words*
+
+I repent and turn to God, so that my sins may be wiped out and times of refreshing may come from the Lord! Whenever anyone turns to the Lord, the veil is taken away. I seek the Lord while He may be found; I call on Him while He is near. I forsake my own way and my own thoughts, and I turn to Him, for He will have mercy on me, and to our God, for He will freely pardon. Return to the Lord your God; your sins have been your downfall. I take words with me, and I say, Forgive all my sins and receive me graciously. A turn can happen in a moment: a whispered prayer, a tear, a decision. His arms are open. Heaven brings a feast. Everything old begins to loosen. Everything new begins to bloom. Today I turn toward Him with my whole heart. Thank You, Father, for welcoming me back! Hallelujah!
+
+**Scriptural foundation:** Acts 3:19–20; 2 Corinthians 3:16; Isaiah 55:6–7; Hosea 14:1–2.
+
+### Sunday 21 November 2027
+
+*WABV-LW-328 · Day 328 of 368 · 159 words*
+
+When pride comes, then comes disgrace, but with humility comes wisdom! Humility is the instruction that leads to wisdom, and humility comes before honour. The Lord says, This is the one I esteem: those who are humble and contrite in spirit, and who tremble at My word. He guides the humble in what is right and teaches them His way. I decline the arrogance that closes my ears. I want to learn from everyone: from the elderly and the young, from the educated and the simple, from friends and critics. I admit my mistakes quickly and I give credit generously. I keep a teachable spirit. Pride is a tiring burden; humility is a restful liberty. When I serve in the background, I find delight. When I am praised, I turn the glory upward. When I am corrected, I say thank you. Today I walk low and learn much. Thank You, Lord, for the wisdom that comes from humility! Hallelujah!
+
+**Scriptural foundation:** Proverbs 11:2; Proverbs 15:33; Isaiah 66:2; Psalm 25:9.
+
+### Monday 22 November 2027
+
+*WABV-LW-329 · Day 329 of 368 · 159 words*
+
+It was not I who selected Him; He selected me and commissioned me to go and produce lasting fruit! Before I formed you in the womb I knew you, says the Lord; before you were born I set you apart. He chose me in Christ before the creation of the world to be holy and blameless in His sight. Then I heard the voice of the Lord saying, Whom shall I send? And who will go for us? And I answered that I am here, and He should send me! I am chosen, loved and commissioned. My assignments are tailored to my personality, my background and my gifts. Whether I teach, build, heal, cook, write or lead, I am on a mission. I go not by my own authority but by His. I go with confidence in His appointment and humility in His presence. Today I answer, Here am I. Thank You, Lord, for choosing and sending me! Hallelujah!
+
+**Scriptural foundation:** John 15:16; Jeremiah 1:5; Isaiah 6:8; Ephesians 1:4.
+
+### Tuesday 23 November 2027
+
+*WABV-LW-330 · Day 330 of 368 · 153 words*
+
+Times of refreshing come from the presence of the Lord, and I open my soul to them! He makes me lie down in green pastures; He leads me beside quiet waters; He refreshes my soul. Those who hope in the Lord will renew their strength. A generous person will prosper; whoever refreshes others will be refreshed. I try a new place to pray, a new Psalm to read, a new song to sing and a new friend to encourage. I step into nature, I linger in worship and I laugh in His presence. Refreshing is not a luxury; it is how His people keep going. As I refresh others with a meal, a call or a kind word, I am watered myself. My spirit lifts like a flower after rain. My mind clears like air after a storm. Today I welcome the wind of His Spirit. Thank You, Lord, for restoring me! Hallelujah!
+
+**Scriptural foundation:** Acts 3:19; Psalm 23:2–3; Isaiah 40:31; Proverbs 11:25.
+
+### Wednesday 24 November 2027
+
+*WABV-LW-331 · Day 331 of 368 · 157 words*
+
+Blessed is the one You discipline, Lord, the one You teach from Your law, giving them relief from days of trouble! Blessed is the one whom God corrects, so I do not despise the discipline of the Almighty. Whoever loves discipline loves knowledge, but whoever hates correction is foolish. God disciplines us for our good, in order that we may share in His holiness. No discipline seems pleasant at the time, but painful. Later on, however, it produces a harvest of righteousness and peace for those who have been trained by it. I decline resentment and I decline despair. I choose gratitude and growth. I listen to a wise friend's honest word. I accept a teacher's critique. I examine my life with His light. Training builds muscle, and muscle makes strength. The same hand that corrects me also holds me. Today I yield to His loving instruction. Thank You, Father, for caring enough to correct me! Hallelujah!
+
+**Scriptural foundation:** Psalm 94:12–13; Job 5:17; Proverbs 12:1; Hebrews 12:10–11.
+
+### Thursday 25 November 2027
+
+*WABV-LW-332 · Day 332 of 368 · 154 words*
+
+Worthy is the Lamb, who was slain, to receive power and wealth and wisdom and strength and honour and glory and praise! To Him who sits on the throne and to the Lamb be praise and honour and glory and power, for ever and ever! All the angels stood round the throne and fell on their faces and worshipped God, saying, Amen! Praise and glory and wisdom and thanks and honour and power and strength be to our God for ever and ever. Praise Him, all His angels; praise Him, sun and moon; praise Him, all you shining stars. Stand up and praise the Lord your God, who is from everlasting to everlasting. I add my voice to the chorus. My earthly song joins the eternal one. In the car, in the shower, in the church and in the field, I sing. Today I worship the Lamb. Thank You, Jesus, for being worthy! Hallelujah!
+
+**Scriptural foundation:** Revelation 5:12–13; Revelation 7:11–12; Psalm 148:1–5; Nehemiah 9:5.
+
+### Friday 26 November 2027
+
+*WABV-LW-333 · Day 333 of 368 · 152 words*
+
+The Lord has made plain what is good and what He asks of me: to be fair, to treasure mercy and to stay humble before my God! I keep it simple. Whoever can be trusted with very little can also be trusted with much. I make it my ambition to lead a quiet life, to work with my hands and to win the respect of those outside the faith. I will not let love and loyalty leave me; I wear them like a necklace and engrave them on my heart, and so I gain favour and a good reputation before God and people. I seek no spotlight. I show up, I tell the truth, I serve and I pray. Simple faithfulness, repeated daily, builds a life of great weight. Nothing is hidden from my Father's eyes. Today I will be simply faithful. Thank You, Lord, for the dignity of small things! Hallelujah!
+
+**Scriptural foundation:** Micah 6:8; Luke 16:10; 1 Thessalonians 4:11–12; Proverbs 3:3–4.
+
+### Saturday 27 November 2027
+
+*WABV-LW-334 · Day 334 of 368 · 154 words*
+
+Oh, that You would rend the heavens and come down, so that the mountains would tremble before You! Restore us, O God; make Your face shine on us, that we may be saved. The hour has come for me to wake from my slumber, because my salvation is nearer now than when I first believed. The Lord is good to those whose hope is in Him, to the one who seeks Him. Tomorrow the season of Advent begins, and my heart prepares. I make space for quiet, for candles, for Scripture and for remembrance. I long for His coming: the first, in Bethlehem, and the second, in glory. The ache in my heart is not a sign of absence but of homesickness for the King. I pray for peace on earth and goodwill among people. Today I begin to wait with joy. Thank You, Lord, for the gift of Advent! Come, Lord Jesus! Hallelujah!
+
+**Scriptural foundation:** Isaiah 64:1; Psalm 80:3; Romans 13:11; Lamentations 3:25.
+
+### Sunday 28 November 2027
+
+*WABV-LW-335 · Day 335 of 368 · 153 words*
+
+A child is born to us, a son is given to us, and the government will be on His shoulders! He will be called Wonderful Counsellor, Mighty God, Everlasting Father and Prince of Peace. Of the increase of His government and peace there will be no end. The days are coming, declares the Lord, when I will fulfil the good promise I made. At that time I will make a righteous Branch sprout from David's line. When these things begin to take place, I stand up and lift my head, because my redemption is drawing near. Lift up your heads, you gates; be lifted up, you ancient doors, that the King of glory may come in. Today I light the first candle, and the flame says: Hope. I make room in my home, my calendar and my heart. The King is coming, and I am ready to welcome Him. Come, Lord Jesus! Hallelujah!
+
+**Scriptural foundation:** Isaiah 9:6–7; Jeremiah 33:14–15; Luke 21:28; Psalm 24:7.
+
+### Monday 29 November 2027
+
+*WABV-LW-336 · Day 336 of 368 · 144 words*
+
+Nothing is impossible with God, and blessed is she who has believed that the Lord would fulfil His promises to her! God is no human being who deceives, nor a mortal who changes His mind. Does He speak and not act, or promise and not deliver? No matter how many promises God has made, they are yes in Christ. I take comfort in Mary's faith: she heard an impossible word and answered, I am the Lord's servant; may it be to me as You have said. Advent reminds me that God keeps appointments. Every prophecy of old came true at Bethlehem, and every promise to me will come true as well. I place my hope in a faithful God. I prepare my heart, I wait with trust and I say amen. Today I echo Mary's yes. Thank You, Lord, for fulfilling Your word! Hallelujah!
+
+**Scriptural foundation:** Luke 1:37; Luke 1:45; Numbers 23:19; 2 Corinthians 1:20.
+
+### Tuesday 30 November 2027
+
+*WABV-LW-337 · Day 337 of 368 · 153 words*
+
+A voice of one calling: In the wilderness prepare the way for the Lord; make straight in the desert a highway for our God! Every valley shall be raised up, every mountain and hill made low; the rough ground shall become level, the rugged places a plain. And the glory of the Lord will be revealed, and all people will see it together. John the Baptist cried out to prepare the way, and I answer his call. I level my pride and I fill my valleys of fear. I straighten crooked habits and I smooth rough words. I clear a road in my heart for the King. I decline the clutter of distraction, which blocks His arrival. I confess what needs confessing, I forgive what needs forgiving and I welcome what needs welcoming. Preparation is not drudgery; it is joyful expectation. Today I make ready. Thank You, Lord, for coming to me! Hallelujah!
+
+**Scriptural foundation:** Isaiah 40:3–5; Luke 3:4–6; Malachi 3:1; Mark 1:2–3.
+
+## December 2027
+
+### Wednesday 1 December 2027
+
+*WABV-LW-338 · Day 338 of 368 · 152 words*
+
+The wolf will live with the lamb, the leopard will lie down with the goat, and a little child will lead them! They will neither harm nor destroy on all My holy mountain, for the earth will be filled with the knowledge of the Lord as the waters cover the sea. Glory to God in the highest heaven, and peace on earth for those who enjoy His favour. He will stand and shepherd His flock in the strength of the Lord, and He will be our peace. Christ came and preached peace to those who were far away and peace to those who were near. It is God's agenda. I work for peace in my home, my street and my church. I forgive and I invite. This season I want to carry a calm that the news cannot break. Today I seek peace and pursue it. Thank You, Prince of Peace! Hallelujah!
+
+**Scriptural foundation:** Isaiah 11:6–9; Luke 2:14; Micah 5:4–5; Ephesians 2:17.
+
+### Thursday 2 December 2027
+
+*WABV-LW-339 · Day 339 of 368 · 157 words*
+
+Do not be afraid, said the angel; I bring you good news that will cause great joy for all the people! Today in the town of David, a Saviour has been born to me; He is the Messiah, the Lord. Shout for joy to the Lord, all the earth; burst into jubilant song with music. The desert and the parched land will be glad; the wilderness will rejoice and blossom. Sing, daughter of Zion; shout aloud; be glad and rejoice with all your heart! The Lord has taken away your punishment; the King is with you. I decline the hollow glitter of the season. I seek the deeper joy of the manger: God with us, humble and near. I sing the old carols with new wonder. I give gifts, I share meals and I make music. Wherever I go, I carry good news. Today I rejoice. Thank You, God, for Your gift! Joy to the world! Hallelujah!
+
+**Scriptural foundation:** Luke 2:10–11; Psalm 98:4; Isaiah 35:1–2; Zephaniah 3:14–15.
+
+### Friday 3 December 2027
+
+*WABV-LW-340 · Day 340 of 368 · 152 words*
+
+All this took place to fulfil what the Lord had said through the prophet: The virgin will conceive and give birth to a son, and they will call Him Immanuel, which means, God with us! The Word became flesh and made His dwelling among us. Since the children have flesh and blood, He too shared in their humanity. God stepped into my story, not as a distant observer but as a participant. He knows hunger, weariness, laughter and sorrow. I decline to believe that He is detached. He is near, in the cradle and in the cross, in the kitchen and in the hospital. In every Advent candle, I see His light and in every carol, I hear His closeness. I do not need to climb to meet Him; He has come down to me. Today I rest in the wonder of His nearness. Thank You, Immanuel, for being with us! Hallelujah!
+
+**Scriptural foundation:** Matthew 1:22–23; Isaiah 7:14; John 1:14; Hebrews 2:14.
+
+### Saturday 4 December 2027
+
+*WABV-LW-341 · Day 341 of 368 · 155 words*
+
+I wait for the Lord, my whole being waits, and in His word I put my hope! I wait for the Lord more than watchmen wait for the morning, more than watchmen wait for the morning. I stand at my watch and look to see what He will say to me. I wait for the blessed hope, the appearing of the glory of our great God and Saviour, Jesus Christ. Be patient and stand firm, because the Lord's coming is near. I decline the grumbling that fills long hours. I use the waiting for prayer, kindness and quiet. I make lists of promises. I pray for the people near me. I prepare my home. Watchfulness is not anxious scanning; it is alert love. Each night I look at the stars and I remember the star that led the wise men. Today I wait with hope. Thank You, Lord, for the promise of Your coming! Hallelujah!
+
+**Scriptural foundation:** Psalm 130:5–6; Habakkuk 2:1; Titus 2:13; James 5:8.
+
+### Sunday 5 December 2027
+
+*WABV-LW-342 · Day 342 of 368 · 149 words*
+
+The people walking in darkness have seen a great light; on those living in the land of deep darkness a light has dawned! I am the light of the world, says Jesus; whoever follows Me will never walk in darkness, but will have the light of life. Because of the tender mercy of our God, by which the rising sun will come to us from heaven to shine on those living in darkness and in the shadow of death, to guide our feet into the path of peace. I decline to lean into gloom. In these short, dark days, my heart is lit by a candle that no night can extinguish. I turn on a lamp, I open the curtains and I greet the dawn. I thank Him for each face that glows with kindness. Today I follow the Light. Thank You, Lord Jesus, light of the world! Hallelujah!
+
+**Scriptural foundation:** Isaiah 9:2; John 8:12; Luke 1:78–79; Matthew 4:16.
+
+### Monday 6 December 2027
+
+*WABV-LW-343 · Day 343 of 368 · 154 words*
+
+Here I am, Jesus says; I stand at the door and knock; if anyone hears My voice and opens the door, I will come in. I open mine. There was no room for Him in the inn, but I make room in my heart. Who may ascend the mountain of the Lord? The one who has clean hands and a pure heart. The wise men went into the house, saw the child with His mother Mary, bowed down and worshipped Him, then opened their treasures and presented Him with gifts. I bring Him my first and my best: my attention, my love, my talents and my gratitude. I sweep my inner house of resentment and worry. I light a lamp of welcome. A heart that is ready for the King becomes a home for peace. Today I prepare, I offer and I worship. Thank You, Lord Jesus, for coming to dwell with me! Hallelujah!
+
+**Scriptural foundation:** Revelation 3:20; Psalm 24:3–4; Luke 2:7; Matthew 2:11.
