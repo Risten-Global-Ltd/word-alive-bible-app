@@ -2383,3 +2383,197 @@ I fix my eyes not on what is seen, but on what is unseen, since what is seen is 
 The Lord gives sleep to those He loves, and He gives peace to every home that welcomes Him! May the Lord turn His face toward me and give me peace. When I enter a house, I say, Peace to this house, and if someone who promotes peace is there, my peace will rest on them. My people will live in peaceful dwelling places, in secure homes, in undisturbed places of rest. I speak peace over my doors, my rooms and my relationships. I decline the tension that tries to settle at the dinner table. I invite the Prince of Peace to preside. We eat together, we talk together and we pray together. Conflict is met with kindness, and mistakes with mercy. My home is a haven for family, friends and strangers. The sound in my house is gentle: laughter, music and quiet. Today I carry peace through every threshold. Thank You, Lord, for the peace of home! Hallelujah!
 
 **Scriptural foundation:** Psalm 127:2; Numbers 6:26; Luke 10:5–6; Isaiah 32:18.
+
+### Wednesday 20 October 2027
+
+*WABV-LW-296 · Day 296 of 368 · 160 words*
+
+The light shines in the darkness, and the darkness has not overcome it, and it never will! Darkness may cover the earth and thick darkness the peoples, but the Lord rises upon me, and His glory appears over me. Nations will come to my light and kings to the brightness of my dawn. Even in the dark, light dawns for the upright, for those who are gracious, compassionate and righteous. The God who said, Let light shine out of darkness, has made His light shine in my heart, to give me the light of the knowledge of His glory in the face of Jesus Christ. As the evenings grow shorter, I do not grow gloomy. I light a candle, I open the Word and I welcome the presence of the One who never leaves. They are the setting for stars. My home glows with warmth and welcome. Today I carry the Light into every shadow. Thank You, Lord Jesus! Hallelujah!
+
+**Scriptural foundation:** John 1:5; Isaiah 60:2–3; Psalm 112:4; 2 Corinthians 4:6.
+
+### Thursday 21 October 2027
+
+*WABV-LW-297 · Day 297 of 368 · 152 words*
+
+I am surrounded by a great cloud of witnesses, and I give thanks for every faithful believer who went before me! I remember my leaders who spoke the Word of God to me; I consider the outcome of their way of life and imitate their faith. The name of the righteous is used in blessings, and their memory lives on. I thank the Lord for grandparents who prayed, for teachers who taught, for pastors who served and for friends who stood by. Some are with Him now, standing in the great multitude from every nation, tribe, people and language, wearing white robes and holding palm branches. Their race is run; mine continues. Stories of their courage warm my heart and strengthen my steps. I will leave a legacy of faith for those who follow. Today I honour the saints, living and departed. Thank You, Lord, for the communion of Your people! Hallelujah!
+
+**Scriptural foundation:** Hebrews 12:1; Hebrews 13:7; Revelation 7:9; Proverbs 10:7.
+
+### Friday 22 October 2027
+
+*WABV-LW-298 · Day 298 of 368 · 154 words*
+
+This is to my Father's glory, that I bear much fruit, showing myself to be His disciple! Like a tree planted by streams of water, yielding its fruit in season, I do not wither. Once again a remnant will take root below and bear fruit above. Your fruitfulness comes from Me, says the Lord. I do not depend on my own cleverness, my own schedule or my own strength. My fruit grows because of His life in me. I decline the anxiety of production. I abide, and the harvest follows. Some seasons are for blossoms and some for roots. Even the leaves that fall provide food for the soil. I trust the Lord of every season. People are fed by what I have become: patient, kind, trustworthy, joyful and generous. Their lives are enriched, and the Father is glorified. Today I abide, and I bear. Thank You, Lord, for making my life fruitful! Hallelujah!
+
+**Scriptural foundation:** John 15:8; Psalm 1:3; Isaiah 37:31; Hosea 14:8.
+
+### Saturday 23 October 2027
+
+*WABV-LW-299 · Day 299 of 368 · 150 words*
+
+The name of the Lord is a fortified tower; the righteous run to it and are safe! Some trust in chariots and some in horses, but I trust in the name of the Lord my God. Everyone who calls on the name of the Lord will be saved. I call on Him by name when I am afraid, when I am confused, when I am grateful and when I have no words. His name is Provider, Healer, Peace, Shepherd, Banner, Righteousness and Presence. Each name is a door. They have their place, but they cannot save. I speak His name over my children, my home and my fears, and I find that my trembling stops. The tower is high and the walls are thick. Inside, I am sheltered, and from there I can see far. Today I run to the Name. Thank You, Lord, for being my strong tower! Hallelujah!
+
+**Scriptural foundation:** Proverbs 18:10; Psalm 20:7; Joel 2:32; Romans 10:13.
+
+### Sunday 24 October 2027
+
+*WABV-LW-300 · Day 300 of 368 · 149 words*
+
+Great things have been done for us by the Lord, and gladness fills us! Three hundred days of His mercy are behind me. I remember the long way the Lord my God has led me; He has humbled me, tested me and taught me what is in my heart. Many, Lord my God, are the wonders You have done, the things You planned for us; none can compare with You. Were I to speak and tell of Your deeds, they would be too many to declare. My soul blesses the Lord, and I will not let His kindnesses slip from my memory. I look back at hills climbed, storms weathered and friendships formed. The final stretch of the year invites me to deepen my roots and widen my love. I am not the same person who began. Today I celebrate the road. Thank You, Lord, for every step! Hallelujah!
+
+**Scriptural foundation:** Psalm 126:3; Deuteronomy 8:2; Psalm 40:5; Psalm 103:1–2.
+
+### Monday 25 October 2027
+
+*WABV-LW-301 · Day 301 of 368 · 160 words*
+
+Just as each of us has one body with many members, so in Christ we, though many, form one body, and each member belongs to all the others! Speaking the truth in love, we grow to become in every respect the mature body of Him who is the head, that is, Christ. When one part suffers, every part suffers with it; when one part is honoured, every part rejoices. We are all children of God through faith in Christ Jesus, and there is neither Jew nor Gentile, neither slave nor free, neither male nor female, for we are all one. I decline the habit of looking down on any member of the family. The quiet and the loud, the gifted and the learning, the old and the young all belong. I treasure my church family and I commit to its growth. I give, I serve and I forgive. Today I choose unity. Thank You, Lord, for making us one! Hallelujah!
+
+**Scriptural foundation:** Romans 12:4–5; Ephesians 4:15–16; 1 Corinthians 12:26; Galatians 3:26–28.
+
+### Tuesday 26 October 2027
+
+*WABV-LW-302 · Day 302 of 368 · 150 words*
+
+From the fullness of His grace I have received one blessing after another! Those who receive God's abundant provision of grace and the gift of righteousness reign in life through the one man, Jesus Christ. I know the generosity of our Lord Jesus: He had every riches and chose poverty for my sake, so that His poverty could make me wealthy in Him. In the coming ages He will show the incomparable riches of His grace, expressed in His kindness to me in Christ Jesus. It is not rationed. It arrives with the sunrise and again at sunset. It covers my mistakes and empowers my service. It teaches and it lifts. It makes me gentle with others and honest with myself. When I think I have used it all, there is more. Today I drink deeply from the well of grace. Thank You, Lord Jesus, for Your boundless kindness! Hallelujah!
+
+**Scriptural foundation:** John 1:16; Romans 5:17; 2 Corinthians 8:9; Ephesians 2:7.
+
+### Wednesday 27 October 2027
+
+*WABV-LW-303 · Day 303 of 368 · 157 words*
+
+I know the plans I have for you, declares the Lord, plans to prosper you and not to harm you, plans to give you hope and a future! When I call on Him and come and pray to Him, He listens to me, and I will seek Him and find Him when I seek Him with all my heart. I will instruct you and teach you in the way you should go; I will counsel you with My loving eye on you. I commit to the Lord whatever I do, and He establishes my plans. I decline the fear that I have strayed beyond His reach. He is wiser than my mistakes and stronger than my delays. His plans are good, though not always easy. They include growth, community, mission and joy. I lean in and listen. His eye is upon me with love. Today I trust the plan. Thank You, Lord, for knowing the way! Hallelujah!
+
+**Scriptural foundation:** Jeremiah 29:11–13; Psalm 32:8; Psalm 138:8; Proverbs 16:3.
+
+### Thursday 28 October 2027
+
+*WABV-LW-304 · Day 304 of 368 · 158 words*
+
+I am alert and of sober mind, because my enemy the devil prowls around like a roaring lion looking for someone to devour! I resist him, standing firm in the faith, because I know that my family of believers throughout the world is undergoing the same kind of sufferings. I do not sleep like others; I stay awake and sober. Watch and pray so that you will not fall into temptation, Jesus says; the spirit is willing, but the flesh is weak. I devote myself to prayer, being watchful and thankful. I decline spiritual drowsiness. I keep short accounts with God, I keep my conscience tender and I keep my friends close. I know my weak points, and I place a guard there. The Lord has equipped me to resist, and the roaring is louder than the bite. Alertness is not anxiety; it is wise readiness. Today I keep watch. Thank You, Lord, for being my guard! Hallelujah!
+
+**Scriptural foundation:** 1 Peter 5:8–9; 1 Thessalonians 5:6; Mark 14:38; Colossians 4:2.
+
+### Friday 29 October 2027
+
+*WABV-LW-305 · Day 305 of 368 · 149 words*
+
+Blessed are those whose strength is in You, whose hearts are set on pilgrimage! As they pass through the Valley of Baka, they make it a place of springs; the autumn rains also cover it with pools. They go from strength to strength, till each appears before God in Zion. I am a pilgrim, and my face is set toward the house of the Lord. Those who trust in the Lord are like Mount Zion, which cannot be shaken but endures for ever. Those who sow with tears will reap with songs of joy. I decline the thought that the road is meaningless. Each step is a prayer, each hill a lesson and each valley a spring in disguise. Travelling companions encourage me. The destination draws me. I carry little and I sing much. Today I take another step toward home. Thank You, Lord, for the pilgrim road! Hallelujah!
+
+**Scriptural foundation:** Psalm 84:5–7; Psalm 122:1–2; Psalm 125:1; Psalm 126:5–6.
+
+### Saturday 30 October 2027
+
+*WABV-LW-306 · Day 306 of 368 · 156 words*
+
+In Christ all the fullness of the Deity lives in bodily form, and in Him I have been brought to fullness! His divine power has given me everything I need for a godly life. My God will meet all my needs according to the riches of His glory in Christ Jesus. Lord, to whom shall I go? You have the words of eternal life. I decline the endless search for more: more experiences, more systems, more secrets. Jesus is not one ingredient; He is the whole feast. In Him I find forgiveness, identity, power, purpose and peace. I do not need a supplement to His sufficiency. I rest, and I grow. When I am tempted to chase novelty, I return to Him. When others offer shortcuts, I choose the narrow path. Complete in Him, I lack nothing essential. Today I live from fullness, not from lack. Thank You, Lord Jesus, for being all I need! Hallelujah!
+
+**Scriptural foundation:** Colossians 2:9–10; 2 Peter 1:3; Philippians 4:19; John 6:68.
+
+### Sunday 31 October 2027
+
+*WABV-LW-307 · Day 307 of 368 · 159 words*
+
+Since I am receiving a kingdom that cannot be shaken, I am thankful, and so I worship God acceptably with reverence and awe! Ascribe to the Lord the glory due His name; bring an offering and come into His courts. Worship the Lord in the splendour of His holiness; tremble before Him, all the earth. I bow down toward Your holy temple and praise Your name for Your unfailing love and Your faithfulness. I guard my steps when I go to the house of God, and I go near to listen. I come with joy and with gravity. I sing with my mind and my heart. I confess what I need to confess, I thank Him for what He has done and I yield to what He is saying. The Lord is a consuming fire, and I welcome His burning of whatever hinders. Today I will worship with all my being. Thank You, Lord, for receiving my praise! Hallelujah!
+
+**Scriptural foundation:** Hebrews 12:28–29; Psalm 96:8–9; Psalm 138:2; Ecclesiastes 5:1.
+
+## November 2027
+
+### Monday 1 November 2027
+
+*WABV-LW-308 · Day 308 of 368 · 154 words*
+
+Through Jesus I have gained access by faith into this grace in which I now stand, and I rejoice in the hope of the glory of God! Why, my soul, are you downcast? Put your hope in God, for I will yet praise Him. Yet this I call to mind, and therefore I have hope: because of the Lord's great love, I am not consumed, for His compassions never fail; they are new every morning. Out of His abundant mercy, He has caused me to be born again to a living hope, through Jesus Christ's rising from the dead. Today's ache is not tomorrow's story. I breathe in His promise and I breathe out my worry. People find hope in me, because I have been found by Hope. In the darkest hour I light a small flame of gratitude. Today I choose hope, and hope chooses me. Thank You, God of all hope! Hallelujah!
+
+**Scriptural foundation:** Romans 5:2–5; Psalm 42:11; Lamentations 3:21–23; 1 Peter 1:3.
+
+### Tuesday 2 November 2027
+
+*WABV-LW-309 · Day 309 of 368 · 153 words*
+
+He saved me, not because of righteous things I had done, but because of His mercy, through the washing of rebirth and renewal by the Holy Spirit, whom He poured out on me generously through Jesus Christ my Saviour! I have a new heart and a new spirit within me; He removed my heart of stone and gave me a heart of flesh. He put His Spirit in me and moved me to follow His decrees. What is born of the Spirit is spirit. If anyone is in Christ, the new creation has come; the old is gone, the new is here! I decline to rely on my own reform. I depend on the Spirit's recreating work. My desires are changing, my affections are warming and my obedience is growing. Gently and steadily, He shapes me. Today I thank Him for the new birth. Thank You, Father, for pouring out Your Spirit! Hallelujah!
+
+**Scriptural foundation:** Titus 3:5–6; Ezekiel 36:26–27; John 3:5–6; 2 Corinthians 5:17.
+
+### Wednesday 3 November 2027
+
+*WABV-LW-310 · Day 310 of 368 · 152 words*
+
+Teach me to count my days, so that my heart may grow wise! Fill me each dawn with Your steadfast love, so that I sing and rejoice through all my life. Show me, Lord, my life's end and the number of my days; let me know how fleeting my life is. When times are good, I am happy; when times are bad, I consider: God has made the one as well as the other. Life is a vapour, and it is precious. I value each conversation, each sunrise and each opportunity. I say what needs saying, I forgive what needs forgiving and I give what needs giving. I reconcile before nightfall. I do not postpone the best. Counting my days does not make me morbid; it makes me grateful and alert. Today I live as someone who knows the worth of a day. Thank You, Lord, for the gift of time! Hallelujah!
+
+**Scriptural foundation:** Psalm 90:12; Psalm 90:14; Psalm 39:4–5; Ecclesiastes 7:14.
+
+### Thursday 4 November 2027
+
+*WABV-LW-311 · Day 311 of 368 · 145 words*
+
+The Lord is my power and my protection; I rely on Him and am helped, and my heart leaps up as I sing to Him! Christ's peace governs my heart, for as part of one body I was called to peace, and I am grateful. I let the message of Christ dwell among me richly as I teach and admonish one another with all wisdom, and as I sing psalms, hymns and songs from the Spirit, with thankfulness rising to God. You are my God, and I will give You thanks; You are my God, and I will exalt You. Thank the Lord, who is good and whose love never ends. I decline murmuring, because gratitude strengthens me. Every thank-you is a brick in the wall that defends my joy. Today I will thank the Lord for strength. Thank You, my Shield and Song! Hallelujah!
+
+**Scriptural foundation:** Psalm 28:7; Colossians 3:15–17; Psalm 118:28–29; Isaiah 12:4.
+
+### Friday 5 November 2027
+
+*WABV-LW-312 · Day 312 of 368 · 153 words*
+
+Let the beloved of the Lord rest secure in Him, for He shields him all day long, and the one the Lord loves rests between His shoulders! Whoever listens to Him will live in safety and be at ease, without fear of harm. In peace I will lie down and sleep, for You alone, Lord, make me dwell in safety. I decline restless nights. When I close my eyes, I lay the day on the altar and I leave it there. I remember that He does not sleep. Doors are locked and hearts are open. The people I love are in His care. I speak a blessing over them as they sleep. Tomorrow's tasks can wait. Tonight I rest between His shoulders, close to His heart. Waking, I will find the world still in His hands. Sleep, for me, is an act of faith. Thank You, Lord, for the gift of rest! Hallelujah!
+
+**Scriptural foundation:** Psalm 4:8; Deuteronomy 33:12; Proverbs 1:33; Isaiah 32:18.
+
+### Saturday 6 November 2027
+
+*WABV-LW-313 · Day 313 of 368 · 156 words*
+
+The Spirit helps me in my weakness! I do not know what to pray for as I ought, but the Spirit Himself intercedes for me. The Father has given me another Advocate to help me and be with me for ever, the Spirit of truth. I will receive power when the Holy Spirit comes on me, and I will be His witness. God sent the Spirit of His Son into my heart, the Spirit who calls out, Abba, Father. In every season, I have a Helper: a Teacher when I am confused, a Comforter when I am sorrowful, a Counsellor when I am unsure and a Strength when I am weary. His presence is personal, patient and powerful. I welcome Him daily. I ask Him to fill me, to lead me, to correct me and to use me. Today I lean on my Helper. Thank You, Holy Spirit, for walking beside me and within me! Hallelujah!
+
+**Scriptural foundation:** Romans 8:26; John 14:16; Acts 1:8; Galatians 4:6.
+
+### Sunday 7 November 2027
+
+*WABV-LW-314 · Day 314 of 368 · 160 words*
+
+I myself will search for My sheep and look after them, says the Lord, and I am one of His flock! As a shepherd looks after his scattered flock, He rescues me from every place where I was scattered on a day of clouds and darkness. Jesus is the Good Shepherd, and the Good Shepherd lays down His life for the sheep. He tends His flock like a shepherd; He gathers the lambs in His arms and carries them close to His heart, and He gently leads those that have young. I was like a sheep going astray, but now I have returned to the Shepherd and Overseer of my soul. I decline the fear of being lost. He knows my name, my path and my pace. He guides me to green pastures and still waters. When I wander, He searches. When I am wounded, He heals. Today I follow His voice. Thank You, Good Shepherd, for finding me! Hallelujah!
+
+**Scriptural foundation:** Ezekiel 34:11–12; John 10:11; Isaiah 40:11; 1 Peter 2:25.
+
+### Monday 8 November 2027
+
+*WABV-LW-315 · Day 315 of 368 · 154 words*
+
+I remain confident of this: I will see the goodness of the Lord in the land of the living! Wait for the Lord; be strong and take heart and wait for the Lord. Let them give thanks to the Lord for His unfailing love and His wonderful deeds for mankind, for He satisfies the thirsty and fills the hungry with good things. The Lord is good, a refuge in times of trouble. He cares for those who trust in Him. Taste and see that the Lord is good; blessed is the one who takes refuge in Him. I decline the cynicism that says goodness is rare. I taste it in a warm meal, a welcoming smile, a faithful friend and a prayer answered. I see it in forgiveness, in sunrise and in song. Every day I eat from His hand. Today I look for goodness, and I find it. Thank You, good Father! Hallelujah!
+
+**Scriptural foundation:** Psalm 27:13–14; Psalm 107:8–9; Nahum 1:7; Psalm 34:8.
+
+### Tuesday 9 November 2027
+
+*WABV-LW-316 · Day 316 of 368 · 146 words*
+
+If we are thrown into the blazing furnace, the God we serve is able to deliver us, and He will rescue us from Your Majesty's hand; but even if He does not, we want You to know that we will not serve Your gods! That was the testimony of three friends of Daniel, and it is mine. When I walk through the fire, I will not be burned; the flames will not set me ablaze. In the furnace, a fourth figure walked with them, and He walks with me. I decline compromise when pressure rises. I stand tall, bow to no idol and trust in the Living God. Whether He rescues me from the fire or in it, He is with me. The only things burned are the ropes that bound me. Today I stand with courage. Thank You, Lord, for walking in the fire! Hallelujah!
+
+**Scriptural foundation:** Daniel 3:17–18; Isaiah 43:2; 1 Peter 4:12–13; Daniel 3:25.
+
+### Wednesday 10 November 2027
+
+*WABV-LW-317 · Day 317 of 368 · 160 words*
+
+The stranger living with you must be treated as your native-born; love them as yourself, for you were foreigners in Egypt! I was a stranger and you invited Me in, says the Lord. He defends the cause of the fatherless and the widow, and loves the foreigner, giving them food and clothing, and I am to love those who are foreigners. I am no longer a foreigner or stranger, but a fellow citizen with God's people and a member of His household. I remember what it is to be welcomed, and I open my arms. I smile at the newcomer, I learn a name, I share a meal and I offer help with forms, language and loneliness. Every church and every street should be a place where the stranger finds a friend. People who come from other lands bring gifts of faith, food and perspective. Today I will welcome someone. Thank You, Lord, for including me in Your household! Hallelujah!
+
+**Scriptural foundation:** Leviticus 19:34; Matthew 25:35; Deuteronomy 10:18–19; Ephesians 2:19.
+
+### Thursday 11 November 2027
+
+*WABV-LW-318 · Day 318 of 368 · 151 words*
+
+I see to it that no bitter root grows up to cause trouble and defile many! I get rid of all bitterness, rage and anger, brawling and slander, along with every form of malice, and I am kind and compassionate, forgiving as Christ forgave me. When my heart was grieved and my spirit embittered, I was senseless and ignorant; I was a brute beast before You, yet I am always with You; You hold me by my right hand. A heart at peace gives life to the body, but envy rots the bones. I name it, I give it to Him and I choose the path of release. Bitterness poisons the one who carries it. Forgiveness frees the carrier first. I pray for the person who hurt me, and my heart softens. Today I pull up the root, and I plant mercy. Thank You, Lord, for holding my right hand! Hallelujah!
+
+**Scriptural foundation:** Hebrews 12:15; Ephesians 4:31–32; Psalm 73:21–23; Proverbs 14:30.
+
+### Friday 12 November 2027
+
+*WABV-LW-319 · Day 319 of 368 · 156 words*
+
+For the joy set before Him, Jesus endured the cross, scorning its shame, and sat down at the right hand of the throne of God, so I fix my eyes on Him and I do not grow weary and lose heart! You make known to me the path of life; You will fill me with joy in Your presence, with eternal pleasures at Your right hand. Jesus says, Now is your time of grief, but I will see you again and you will rejoice, and no one will take away your joy. The Lord your God is with you; He will rejoice over you with singing. A joyful ending is promised. In the meantime, I carry a small piece of that joy into today. It makes me gentle with sorrow and generous with laughter. Joy will have the final say. Today I look ahead with delight. Thank You, Jesus, for enduring the cross for me! Hallelujah!
+
+**Scriptural foundation:** Hebrews 12:2–3; Psalm 16:11; John 16:22; Zephaniah 3:17.
