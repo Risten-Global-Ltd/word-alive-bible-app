@@ -1,0 +1,15 @@
+{
+ "errors": [],
+ "warnings": [
+  "Day 188: possible American spelling 'fulfilled'",
+  "145 days not yet written (first missing: Day 224)"
+ ],
+ "coverage": {
+  "required": 368,
+  "written": 223,
+  "missing_count": 145,
+  "first": "2026-12-29",
+  "last": "2027-12-31"
+ },
+ "eo": "checked against EO affirmation text (Scripture wording shared with WABV excluded): 0 days flagged"
+}

@@ -1,0 +1,42 @@
+{
+ "name": "The Living Word Daily Affirmations",
+ "app": "WABV",
+ "independent_of": "EO Multiversion Bible",
+ "start": "2026-12-29",
+ "end": "2027-12-31",
+ "total_required": 368,
+ "style": {
+  "language": "British English",
+  "target_words": "140-160",
+  "max_words": 175,
+  "references": "3-4",
+  "voice": "first-person, revelation-driven declarations",
+  "titles": "none"
+ },
+ "status": "in progress",
+ "batches": [
+  "batch-01.json",
+  "batch-02.json",
+  "batch-03.json",
+  "batch-04.json",
+  "batch-05.json",
+  "batch-06.json",
+  "batch-07.json",
+  "batch-08.json",
+  "batch-09.json",
+  "batch-10.json"
+ ],
+ "owner_benchmark": {
+  "days": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "file": "source/owner-supplied-benchmark-days-1-7.txt",
+  "status": "awaiting owner confirmation"
+ }
+}
