@@ -5,6 +5,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#09182F">
 
 <meta name="description" content="Word Alive Bible Version (WABV): read, listen to and study all 66 books, with a daily word and The Living Word Daily Affirmations.">
@@ -913,6 +916,14 @@ body{font-feature-settings:"kern","liga";-webkit-font-smoothing:antialiased}
 .hm-bar .bw{align-items:flex-start}
 @media(max-width:359px){.hm-bar .bw small{display:none}.hm-bar .brand{max-width:calc(100% - 190px)}}
 @media(min-width:900px){.hm-bar .brand{display:none}}
+/* hero: WABV + Word Alive Bible Version only; header keeps the book mark */
+.hm-bar .bw{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hm-bar .brand{max-width:none}
+.hm-ttl{padding-top:16px}
+.hm-ttl h1{font-size:clamp(2.4rem,10.5vw,3.2rem);letter-spacing:.02em;margin-top:0}
+.hm-ttl p{font-size:1.02rem;letter-spacing:.04em;margin-top:2px}
+.top{padding-top:calc(6px + env(safe-area-inset-top,0px))}
+@media(min-width:900px){.top{padding-top:6px}}
 </style>
 <button class="skip" id="skip" type="button">Skip to content</button>
 <div class="app" id="app">
@@ -1279,7 +1290,7 @@ function renderHome(){
   bar.appendChild(btn("ic","search","",function(){setTab("study","find");var q=document.getElementById("q");if(q)q.focus()},"Search the Bible"));
   bar.appendChild(btn("ic","gear","",settingsSheet,"Reading settings"));
   hero.appendChild(bar);
-  var tt=el("div","hm-ttl");tt.appendChild(el("div","hm-eye","Faith \u00B7 Revelation \u00B7 Transformation"));var h1=el("h1");h1.appendChild(document.createTextNode("The "));h1.appendChild(el("em",null,"Living"));h1.appendChild(document.createTextNode(" Word"));tt.appendChild(h1);tt.appendChild(el("p",null,"A Bible for Revelation, Depth and Everyday Life."));tt.appendChild(el("i","swoosh"));hero.appendChild(tt);
+  var tt=el("div","hm-ttl");var h1=el("h1",null,"WABV");tt.appendChild(h1);tt.appendChild(el("p",null,"Word Alive Bible Version"));tt.appendChild(el("i","swoosh"));hero.appendChild(tt);
   var V=votd(),tk=dkey(),AT=AFM[tk];
   var collapsed=tcState();
   if(collapsed){
