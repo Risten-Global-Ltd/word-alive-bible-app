@@ -914,6 +914,22 @@ body{font-feature-settings:"kern","liga";-webkit-font-smoothing:antialiased}
 .hm-ttl p{font-size:1.02rem;letter-spacing:.04em;margin-top:2px}
 .top{padding-top:calc(6px + env(safe-area-inset-top,0px))}
 @media(min-width:900px){.top{padding-top:6px}}
+/* Today's Reading panel: wave edges, heading, date with icon, per supplied design */
+.hm-glass{background:linear-gradient(180deg,#2D1C50 0%,#1D1235 100%);border-top:3px solid #E0B84A;border-radius:42% 58% 0 0/54px 30px 0 0;padding-top:26px}
+.hm-glass::after{border-radius:34% 66% 0 0/22px 30px 0 0;height:24px}
+.hm-glass .hm-eye{font-family:var(--brand);font-style:normal;font-weight:700;font-size:1.05rem;color:#F0D58A;padding-left:2px}
+.hm-glass .hm-eye svg{display:none}
+.hm-date{gap:9px;margin-top:6px;font-size:.92rem;color:#FBF6EA}
+.hm-date::before{content:"";width:17px;height:17px;flex:none;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23E0B84A' stroke-width='1.7' stroke-linecap='round'><rect x='4' y='5.5' width='16' height='14.5' rx='2.5'/><path d='M4 10h16M8.5 3.5v4M15.5 3.5v4'/></svg>") center/contain no-repeat}
+.hm-glass .vr{font-weight:700}
+.hm-arrow{background:#E0B84A;color:#2A1245;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.hm-glass q{font-family:var(--scripture);color:#FBF6EA}
+.hm-glass{margin-top:-58px}
+.swoosh{margin-bottom:112px}
+@media(min-width:900px){.hm-glass{margin-top:-64px}.swoosh{margin-bottom:150px}}
+.hm-hero>.art-img{height:150px;object-position:50% 70%}
+.swoosh{margin-bottom:136px}
+@media(min-width:900px){.hm-hero>.art-img{height:200px}.swoosh{margin-bottom:170px}}
 </style>
 <button class="skip" id="skip" type="button">Skip to content</button>
 <div class="app" id="app">
