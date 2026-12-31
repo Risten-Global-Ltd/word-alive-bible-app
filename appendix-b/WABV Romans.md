@@ -464,11 +464,11 @@
 
 **32** He who did not spare his own Son but handed him over for us all, how will he not also give us all things with him, freely?
 
-**33** Who will bring a charge against God's chosen ones? God is the one who declares righteous \[G-DIKAIOSUNE\].
+**33** Who will bring a charge against God's chosen ones? Could it be God? The same God who declares righteous \[G-DIKAIOSUNE\]?
 
-**34** Who is the one who condemns? Christ Jesus is the one who died, and even more, who was raised, who is at the right hand of God, who also pleads for us.
+**34** Who is the one who condemns? Is it Christ Jesus? The one who died, and even more, who was raised, who is at the right hand of God, who also pleads for us?
 
-**35** Who will separate us from the love \[G-AGAPE\] of Christ? Affliction, or distress, or persecution, or famine, or nakedness, or danger, or sword?
+**35** Who will separate us from the love \[G-AGAPE\] of Christ? Could affliction, distress, persecution, famine, nakedness, danger, or sword have such power?
 
 **36** As it is written: "For your sake we are being put to death all day long. We were counted as sheep for slaughter."
 
