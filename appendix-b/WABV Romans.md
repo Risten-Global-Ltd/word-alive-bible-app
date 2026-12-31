@@ -436,7 +436,7 @@
 
 **18** For I reckon that the sufferings of the present time are not worth comparing with the glory \[G-DOXA\] that is going to be revealed to us.
 
-**19** For the creation waits with eager expectation for the revealing of the sons of God.
+**19** For the creation waits earnestly for the unveiling and shining forth of the sons of God.
 
 **20** For the creation was subjected to futility, not willingly, but through the one who subjected it, in hope
 
