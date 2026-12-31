@@ -454,13 +454,13 @@
 
 **27** And the one who searches hearts knows what the mind of the Spirit is, because he pleads for the holy ones \[G-HAGIOS\] in accordance with God.
 
-**28** And we know that for those who love \[G-AGAPE\] God all things work together for good, for those who are called according to his purpose.
+**28** And we know that for those who love \[G-AGAPE\] God, all things work together for their good, because they have been called according to his purpose.
 
-**29** For those whom he knew beforehand he also marked out beforehand to be shaped like the image of his Son, so that he might be the firstborn among many brothers.
+**29** For those whom he knew beforehand he also marked out ahead of time to be shaped, fashioned and made like the image of his Son, so that he might be the firstborn among many brothers.
 
 **30** And those whom he marked out beforehand, these he also called. And those whom he called, these he also declared righteous \[G-DIKAIOSUNE\]. And those whom he declared righteous, these he also glorified \[G-DOXA\].
 
-**31** What then shall we say to these things? If God is for us, who is against us?
+**31** What then shall we say to these things? If God is for us, who can possibly be against us?
 
 **32** He who did not spare his own Son but handed him over for us all, how will he not also give us all things with him, freely?
 
