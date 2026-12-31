@@ -161,7 +161,7 @@ to the glory \[G-DOXA\] of God the Father.
 
 **9** and be found in him, not having a righteousness \[G-DIKAIOSUNE\] of my own that comes from the law \[G-NOMOS\], but that which comes through faith in Christ \[G-PISTIS\], the righteousness from God that depends on faith,
 
-**10** that I may know him and the power of his resurrection, and may share his sufferings, becoming like him in his death,
+**10** that I may know him and the power of his resurrection, and may share his sufferings, being shaped and made like him in his death,
 
 **11** that by any means possible I may attain the resurrection from the dead.
 
@@ -183,7 +183,7 @@ to the glory \[G-DOXA\] of God the Father.
 
 **20** But our citizenship is in heaven, and from it we await a Saviour, the Lord Jesus Christ,
 
-**21** who will transform our lowly body to be like his glorious \[G-DOXA\] body, by the power that enables him even to subject all things to himself.
+**21** who will transform our lowly body to be shaped, fashioned and made like his glorious \[G-DOXA\] body, by the power that enables him even to subject all things to himself.
 
 ### Chapter 4
 

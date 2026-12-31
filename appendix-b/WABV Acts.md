@@ -268,7 +268,7 @@
 
 **27** For in this city they really were gathered against your holy \[G-HAGIOS\] servant Jesus, whom you anointed: both Herod and Pontius Pilate, with the nations and the peoples of Israel,
 
-**28** to do whatever your hand and your plan had decided beforehand would happen.
+**28** to do whatever your hand and your plan had marked out beforehand to happen.
 
 **29** And now, Lord, look at their threats and give your slaves complete boldness to speak your word,
 
